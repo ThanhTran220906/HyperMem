@@ -1,0 +1,38 @@
+{
+  "Temporal": {
+    "correct": 64,
+    "wrong": 12,
+    "total": 76,
+    "accuracy_pct": 84.21,
+    "read_prompt_tokens": 927356,
+    "read_completion_tokens": 47801,
+    "read_thoughts_tokens": 7168,
+    "read_total_tokens": 982325,
+    "avg_response_ms": 5863.1,
+    "avg_retrieval_ms": 1603.5
+  },
+  "Overall": {
+    "correct": 98,
+    "wrong": 19,
+    "total": 117,
+    "accuracy_pct": 83.76,
+    "read_prompt_tokens": 1437077,
+    "read_completion_tokens": 82474,
+    "read_thoughts_tokens": 21073,
+    "read_total_tokens": 1540624,
+    "avg_response_ms": 7240.4,
+    "avg_retrieval_ms": 1595.5
+  },
+  "Multi-Hop": {
+    "correct": 34,
+    "wrong": 7,
+    "total": 41,
+    "accuracy_pct": 82.93,
+    "read_prompt_tokens": 509721,
+    "read_completion_tokens": 34673,
+    "read_thoughts_tokens": 13905,
+    "read_total_tokens": 558299,
+    "avg_response_ms": 9793.4,
+    "avg_retrieval_ms": 1580.6
+  }
+}

@@ -1,0 +1,3736 @@
+{
+  "locomo_exp_user_6": [
+    {
+      "qa_index": 1,
+      "question": "Which recreational activity was James pursuing on March 16, 2022?",
+      "answer": "On March 16, 2022, James was **bowling**. During this activity, he achieved two strikes and expressed to John that he has a love for the sport.",
+      "golden_answer": "bowling",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:26"
+      ],
+      "response_duration_ms": 4946.18,
+      "search_duration_ms": 1792.15,
+      "token_usage": {
+        "prompt_tokens": 11798,
+        "completion_tokens": 611,
+        "thoughts_tokens": 367,
+        "total_tokens": 12776
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the recreational activity as bowling, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 28,
+        "thoughts_tokens": 0,
+        "total_tokens": 320
+      },
+      "judge_duration_ms": 1065.08
+    },
+    {
+      "qa_index": 2,
+      "question": "Which places or events have John and James planned to meet at?",
+      "answer": "John and James planned to meet at the following places and events:\n1.  **VR Gaming:** On March 17, 2022, they agreed to meet the following Saturday, **March 26, 2022**, to try VR gaming together.\n2.  **Volunteering:** On June 19, 2022, James agreed to take John to volunteer at the organization where James previously worked during the upcoming weekend, **June 25-26, 2022**.\n3.  **McGee's Pub:** On August 26, 2022, they planned to meet the next day, Saturday, **August 27, 2022**, for a beer. They chose this location after John rejected James's initial suggestion of **Starbucks**.\n4.  **Baseball Game:** On September 4, 2022, John accepted James's invitation to attend a baseball game on Sunday, **September 11, 2022**, where James planned to introduce John to his new girlfriend, **Samantha**.\n5.  **International Travel:** In April 2022, the two agreed on a plan to **travel together** to a different country in **2023**.",
+      "golden_answer": "VR Club, McGee's, baseball game",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:36",
+        "D21:15",
+        "D23:5",
+        "D23:6"
+      ],
+      "response_duration_ms": 13521.41,
+      "search_duration_ms": 1780.84,
+      "token_usage": {
+        "prompt_tokens": 12988,
+        "completion_tokens": 1489,
+        "thoughts_tokens": 1712,
+        "total_tokens": 16189
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes the three locations/events specified in the gold answer (VR gaming, McGee's, and baseball game), even though it provides additional context and extra items.",
+      "judge_token_usage": {
+        "prompt_tokens": 533,
+        "completion_tokens": 48,
+        "thoughts_tokens": 0,
+        "total_tokens": 581
+      },
+      "judge_duration_ms": 877.52
+    },
+    {
+      "qa_index": 3,
+      "question": "Do both James and John have pets?",
+      "answer": "No, only **James** has pets. As of November 7, 2022, **James** owns **three dogs**: **Max**, **Daisy**, and **Ned**. **Daisy** is a **Labrador**, while **Max** and the third dog are **shepherds**. James adopted the puppy **Ned** from a shelter in **Stamford** on **March 28, 2022**, and began introducing him to **Max** and **Daisy** on **June 17, 2022**. \n\n**John** does not have any pets. Although he shared a photo of a dog named **Luna** on **November 7, 2022**, he clarified that she belongs to his **cousin**. Throughout their conversations on **March 20**, **July 22**, and **November 7, 2022**, **John** expressed a strong desire to have a pet and an intention to get one in the future, but he explicitly stated he was not yet ready and had not yet acquired one.",
+      "golden_answer": "No",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:12",
+        "D2:18"
+      ],
+      "response_duration_ms": 12831.19,
+      "search_duration_ms": 1311.82,
+      "token_usage": {
+        "prompt_tokens": 11631,
+        "completion_tokens": 1494,
+        "thoughts_tokens": 1603,
+        "total_tokens": 14728
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that only James has pets and John does not, which aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 469,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 503
+      },
+      "judge_duration_ms": 1201.36
+    },
+    {
+      "qa_index": 4,
+      "question": "When did John resume playing drums in his adulthood?",
+      "answer": "John resumed playing drums in late February 2022. During a conversation on March 27, 2022, John shared a photo of his drum kit and told James he had been playing for a month. Although John later noted on September 18, 2022, that he played when he was younger and had not played recently, his earlier statements confirm he was active in his adulthood during the spring of 2022.",
+      "golden_answer": "February 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D3:5"
+      ],
+      "response_duration_ms": 9235.0,
+      "search_duration_ms": 1385.96,
+      "token_usage": {
+        "prompt_tokens": 12487,
+        "completion_tokens": 889,
+        "thoughts_tokens": 1077,
+        "total_tokens": 14453
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies February 2022 as the time John resumed playing drums.",
+      "judge_token_usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 377
+      },
+      "judge_duration_ms": 980.48
+    },
+    {
+      "qa_index": 5,
+      "question": "What are John and James' favorite games?",
+      "answer": "## STEP 1: RELEVANT MEMORIES EXTRACTION\n- Memory 1: 2022-04-04T13:25:00+08:00 - James revealed his favorite game is **Apex Legends**, which he finds intense and fast-paced.\n- Memory 2: 2022-04-29T13:53:00+08:00 - John was playing **Assassin's Creed Valhalla**. John guessed James was playing **Civilization VI**. John mentioned playing a card game with numbers and colors (Uno-style) on April 27, 2022.\n- Memory 3: 2022-04-12",
+      "golden_answer": "John's favorite game is CS:GO, and James's is Apex Legends.",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D3:11",
+        "D4:16"
+      ],
+      "response_duration_ms": 13967.11,
+      "search_duration_ms": 1223.31,
+      "token_usage": {
+        "prompt_tokens": 12984,
+        "completion_tokens": 162,
+        "thoughts_tokens": 3930,
+        "total_tokens": 17076
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer fails to identify John's favorite game and provides incorrect information regarding his preferences.",
+      "judge_token_usage": {
+        "prompt_tokens": 423,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 454
+      },
+      "judge_duration_ms": 1047.89
+    },
+    {
+      "qa_index": 8,
+      "question": "How many pets does James have?",
+      "answer": "## STEP 1: RELEVANT MEMORIES EXTRACTION\n- Memory 1: 2022-03-20T20:36:00+08:00 - James shares a photo of his two dogs running in a field and calls them his \"best buddies.\"\n- Memory 3: 2022-05-04T18:07:30 - James identifies one dog, Daisy, as a Labrador and confirms John's guess that his other two dogs are shepherds. He mentions spending the day with his \"beloved pets.\"\n- Memory 5: 2022-11-07T20:09:00 - James states he \"already had three",
+      "golden_answer": "Three dogs.",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:12",
+        "D1:14",
+        "D5:1"
+      ],
+      "response_duration_ms": 18959.56,
+      "search_duration_ms": 1434.44,
+      "token_usage": {
+        "prompt_tokens": 12311,
+        "completion_tokens": 162,
+        "thoughts_tokens": 3930,
+        "total_tokens": 16403
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that James has three dogs based on the provided memory excerpts.",
+      "judge_token_usage": {
+        "prompt_tokens": 406,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 435
+      },
+      "judge_duration_ms": 3030.78
+    },
+    {
+      "qa_index": 9,
+      "question": "What are the names of James's dogs?",
+      "answer": "James has three dogs named **Max**, **Daisy**, and **Ned**. \n\n**Max** and **Daisy** were James's original two dogs (mentioned March 17, 2022). **Daisy** is a Labrador who loves playing with toys, while **Max** is a shepherd and a skilled swimmer who enjoys catching frisbees. James adopted his third dog, a puppy named **Ned** (also a shepherd), from a shelter in **Stamford** on **March 28, 2022**. James began introducing **Ned** to **Max** and **Daisy** on **June 17, 2022**.",
+      "golden_answer": "Ned, Daisy, Max",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:14",
+        "D5:1"
+      ],
+      "response_duration_ms": 8574.13,
+      "search_duration_ms": 1536.26,
+      "token_usage": {
+        "prompt_tokens": 12355,
+        "completion_tokens": 1079,
+        "thoughts_tokens": 960,
+        "total_tokens": 14394
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies all three dogs mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 388,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 414
+      },
+      "judge_duration_ms": 876.1
+    },
+    {
+      "qa_index": 10,
+      "question": "When did James adopt Ned?",
+      "answer": "James adopted his puppy, **Ned**, on **March 28, 2022**, from a shelter in **Stamford**. He shared this news with **John** during a conversation on **April 12, 2022**.",
+      "golden_answer": "first week of April 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D5:1"
+      ],
+      "response_duration_ms": 6836.37,
+      "search_duration_ms": 1596.15,
+      "token_usage": {
+        "prompt_tokens": 12607,
+        "completion_tokens": 863,
+        "thoughts_tokens": 611,
+        "total_tokens": 14081
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer provides a specific date (March 28, 2022) that contradicts the gold answer (first week of April 2022).",
+      "judge_token_usage": {
+        "prompt_tokens": 303,
+        "completion_tokens": 48,
+        "thoughts_tokens": 0,
+        "total_tokens": 351
+      },
+      "judge_duration_ms": 20416.53
+    },
+    {
+      "qa_index": 11,
+      "question": "How was John feeling on April 10, 2022?",
+      "answer": "On April 10, 2022, John was feeling **stressed** and **preoccupied**. According to his conversation with James on April 12, 2022, he had been dealing with a **busy work schedule** \"lately\" and was experiencing **\"life's stresses.\"** These factors had prevented him from making progress on his gaming goals, and he viewed gaming during this time as a necessary but elusive **joyful escape**. At this point, he had not yet met the **three new friends** in his **programming course** (which happened on April 12) who would later help expand his social circle and improve his mood.",
+      "golden_answer": "seeking solitude",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:7"
+      ],
+      "response_duration_ms": 11318.98,
+      "search_duration_ms": 1835.15,
+      "token_usage": {
+        "prompt_tokens": 11289,
+        "completion_tokens": 1011,
+        "thoughts_tokens": 1397,
+        "total_tokens": 13697
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer describes John's state as stressed and preoccupied, which contradicts the gold answer of seeking solitude.",
+      "judge_token_usage": {
+        "prompt_tokens": 392,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 426
+      },
+      "judge_duration_ms": 2127.04
+    },
+    {
+      "qa_index": 13,
+      "question": "When did James visit Italy?",
+      "answer": "James visited Italy in **2021**. He shared this information with John during a conversation on **April 20, 2022**, noting that he found the country beautiful and the food delicious.",
+      "golden_answer": "In 2021",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:12"
+      ],
+      "response_duration_ms": 5068.21,
+      "search_duration_ms": 1313.99,
+      "token_usage": {
+        "prompt_tokens": 12316,
+        "completion_tokens": 593,
+        "thoughts_tokens": 441,
+        "total_tokens": 13350
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2021 as the time of the visit, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 290,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 326
+      },
+      "judge_duration_ms": 46246.21
+    },
+    {
+      "qa_index": 14,
+      "question": "When did James buy himself a new adventure book?",
+      "answer": "James bought himself a new adventure book on **April 26, 2022**. He mentioned this to John during their conversation on April 29, 2022, specifying that he had purchased it three days earlier. The book contained fantasy novels and impressive artwork.",
+      "golden_answer": "April 26, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D8:11"
+      ],
+      "response_duration_ms": 5728.15,
+      "search_duration_ms": 1521.85,
+      "token_usage": {
+        "prompt_tokens": 12223,
+        "completion_tokens": 687,
+        "thoughts_tokens": 619,
+        "total_tokens": 13529
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 313,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 338
+      },
+      "judge_duration_ms": 878.33
+    },
+    {
+      "qa_index": 15,
+      "question": "When did James start playing Civilization VI?",
+      "answer": "James started playing Civilization VI around **March 29, 2022**. This is based on a conversation on **April 29, 2022**, where **John** identified the strategy game **James** was playing as **Civilization VI**, and **James** confirmed he had been playing it for **a month**.",
+      "golden_answer": "March 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D8:29"
+      ],
+      "response_duration_ms": 7007.64,
+      "search_duration_ms": 1415.95,
+      "token_usage": {
+        "prompt_tokens": 13178,
+        "completion_tokens": 815,
+        "thoughts_tokens": 754,
+        "total_tokens": 14747
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies March 2022 as the start date, providing specific context that aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 319,
+        "completion_tokens": 38,
+        "thoughts_tokens": 0,
+        "total_tokens": 357
+      },
+      "judge_duration_ms": 2741.05
+    },
+    {
+      "qa_index": 18,
+      "question": "Which books has John recommended to James?",
+      "answer": "John has recommended the following books and series to James:\n*   **The Name of the Wind**: Recommended on April 29, 2022, as a great novel with excellent writing. John noted it is part of a trilogy.\n*   **The Stormlight Archive**: A fantasy series recommended by John on June 16, 2022.\n*   **Kingkiller Chronicle**: A fantasy series recommended by John on June 16, 2022 (this series includes *The Name of the Wind*).\n*   **The Expanse**: An epic science fiction series recommended by John on June 16, 2022.\n*   **Chess Openings Resource**: On November 5, 2022, John shared an image of a book containing a list of different games to help James with chess opening strategies.",
+      "golden_answer": "The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D8:14",
+        "D14:10"
+      ],
+      "response_duration_ms": 8582.19,
+      "search_duration_ms": 1321.66,
+      "token_usage": {
+        "prompt_tokens": 12798,
+        "completion_tokens": 1149,
+        "thoughts_tokens": 958,
+        "total_tokens": 14905
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the books listed in the gold answer, even though it adds an extra item not present in the gold standard.",
+      "judge_token_usage": {
+        "prompt_tokens": 444,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 483
+      },
+      "judge_duration_ms": 1028.16
+    },
+    {
+      "qa_index": 20,
+      "question": "How many charity tournaments has John organized till date?",
+      "answer": "As of the latest available memory, John has organized **two** charity gaming tournaments:\n\n1. **May 7, 2022:** A tournament for **CS:GO**, which raised funds for a local dog shelter near his residence and provided food for homeless people.\n2. **October 29, 2022:** A tournament featuring **Fortnite**, **Overwatch**, and **Apex Legends**, which raised funds for a children's hospital.",
+      "golden_answer": "two",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D10:2",
+        "D29:1"
+      ],
+      "response_duration_ms": 3066.1,
+      "search_duration_ms": 1243.31,
+      "token_usage": {
+        "prompt_tokens": 11711,
+        "completion_tokens": 815,
+        "thoughts_tokens": 0,
+        "total_tokens": 12526
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that John has organized two charity tournaments, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 343,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 373
+      },
+      "judge_duration_ms": 886.57
+    },
+    {
+      "qa_index": 21,
+      "question": "When did John first organize a charity tournament with his friends?",
+      "answer": "John first organized a charity tournament with his friends on **May 7, 2022**. The tournament was for their favorite game, **CS:GO**, and it attracted many participants. The event successfully raised a significant amount of money, which was primarily donated to a **dog shelter** located near John's residence. Additionally, John and his friends used leftover funds to buy groceries and prepare food for **homeless people**.",
+      "golden_answer": "May 7, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D10:2"
+      ],
+      "response_duration_ms": 11613.94,
+      "search_duration_ms": 1555.87,
+      "token_usage": {
+        "prompt_tokens": 12064,
+        "completion_tokens": 969,
+        "thoughts_tokens": 1902,
+        "total_tokens": 14935
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date specified in the gold answer while providing additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 343,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 372
+      },
+      "judge_duration_ms": 996.7
+    },
+    {
+      "qa_index": 22,
+      "question": "Who or which organizations have been the beneficiaries of John's charity tournaments?",
+      "answer": "Based on the episodic memories, the beneficiaries of John's charity tournaments have been:\n\n1.  **A local dog shelter near John's residence:** This was the primary beneficiary of the **CS:GO** tournament held on **May 7, 2022**.\n2.  **Homeless people:** Leftover funds from the May 7 tournament were used to purchase groceries and prepare food for them.\n3.  **A children's hospital:** This was the beneficiary of the gaming tournament held on **October 29, 2022**, where John and his friends played **Fortnite**, **Overwatch**, and **Apex Legends**.",
+      "golden_answer": "animal shelter, homeless, children's hospital",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D10:10",
+        "D10:12",
+        "D29:1"
+      ],
+      "response_duration_ms": 7500.07,
+      "search_duration_ms": 1543.91,
+      "token_usage": {
+        "prompt_tokens": 11195,
+        "completion_tokens": 813,
+        "thoughts_tokens": 812,
+        "total_tokens": 12820
+      },
+      "model": "gemini-3-flash-preview",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies all three beneficiaries mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 397,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 423
+      },
+      "judge_duration_ms": 907.43
+    },
+    {
+      "qa_index": 23,
+      "question": "When will John start his new job?",
+      "answer": "John originally planned to start his \"dream job\" in July 2022. However, he later revealed on August 6, 2022, that he had left that IT job—which he had held for three years—to pursue a new career path as an organizer of computer game tournaments. Consequently, he is no longer starting the position he announced in June 2022.",
+      "golden_answer": "In July, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D13:5"
+      ],
+      "response_duration_ms": 3348.94,
+      "search_duration_ms": 1261.91,
+      "token_usage": {
+        "prompt_tokens": 11595,
+        "completion_tokens": 838,
+        "thoughts_tokens": 0,
+        "total_tokens": 12433
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer contradicts the gold answer by stating that John is no longer starting the job mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 333,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 368
+      },
+      "judge_duration_ms": 945.28
+    },
+    {
+      "qa_index": 24,
+      "question": "What kind of games has James tried to develop?",
+      "answer": "James has developed several types of games and gaming content:\n1. **Game Modifications:** James has experience creating modifications (mods) for existing games.\n2. **Original Computer Game:** He worked on a project to transform childhood sketches of a main character from his comics into a computer game.\n3. **Virtual World Project:** On April 14, 2022, he collaborated with a friend on a programming project to create a virtual world inspired by *The Witcher 3*.\n4. **Strategy Game:** James successfully developed and finished a complex strategy game using the Unity engine. He was inspired by the depth and complexity of games like *Civilization* and *Total War*.",
+      "golden_answer": "football simulator, virtual world inspired by Witcher 3",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D13:7",
+        "D1:4",
+        "D27:2"
+      ],
+      "response_duration_ms": 3790.95,
+      "search_duration_ms": 1447.56,
+      "token_usage": {
+        "prompt_tokens": 13159,
+        "completion_tokens": 954,
+        "thoughts_tokens": 0,
+        "total_tokens": 14113
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes the virtual world project mentioned in the gold answer and provides additional context about his other development projects.",
+      "judge_token_usage": {
+        "prompt_tokens": 396,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 431
+      },
+      "judge_duration_ms": 1563.53
+    },
+    {
+      "qa_index": 26,
+      "question": "Which countries has James visited?",
+      "answer": "Based on the episodic memories, James has visited the following five countries:\n1. **Italy** (visited in 2021)\n2. **Turkey**\n3. **Mexico**\n4. **Canada** (visited in July 2022, specifically Toronto and Vancouver)\n5. **Greenland** (visited in July 2022, specifically the city of Nuuk)",
+      "golden_answer": "Italy, Mexico, Turkey, Canada, Greenland",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D6:12",
+        "D6:14",
+        "D16:9",
+        "D17:22"
+      ],
+      "response_duration_ms": 2740.22,
+      "search_duration_ms": 1260.8,
+      "token_usage": {
+        "prompt_tokens": 11989,
+        "completion_tokens": 703,
+        "thoughts_tokens": 0,
+        "total_tokens": 12692
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly lists all five countries mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 335,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 361
+      },
+      "judge_duration_ms": 1459.98
+    },
+    {
+      "qa_index": 27,
+      "question": "What kind of classes has James joined?",
+      "answer": "James has joined two types of classes:\n\n*   **Gaming and Programming Course:** James began this course before June 13, 2022. It was designed to merge his passions for gaming and programming, with a primary motivation of self-improvement. As part of this course, he worked on a football simulator, specifically focusing on the difficult task of collecting player databases.\n*   **Cooking Class:** James signed up for this class on September 2, 2022, motivated by a desire to learn something new despite previously disliking cooking. The classes cost $10 each. During his first lesson, he prepared several dishes, including a great omelette, meringue, and learned how to make dough.",
+      "golden_answer": "game design course, cooking classes",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D13:6",
+        "D23:13"
+      ],
+      "response_duration_ms": 3055.83,
+      "search_duration_ms": 1342.58,
+      "token_usage": {
+        "prompt_tokens": 12754,
+        "completion_tokens": 911,
+        "thoughts_tokens": 0,
+        "total_tokens": 13665
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies both the game design/programming course and the cooking classes mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 398,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 432
+      },
+      "judge_duration_ms": 5568.92
+    },
+    {
+      "qa_index": 28,
+      "question": "When did James volunteer at an organization?",
+      "answer": "James volunteered at an organization providing essential items to less fortunate individuals in May 2022.",
+      "golden_answer": "May 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D15:9"
+      ],
+      "response_duration_ms": 2158.21,
+      "search_duration_ms": 1240.33,
+      "token_usage": {
+        "prompt_tokens": 12686,
+        "completion_tokens": 510,
+        "thoughts_tokens": 0,
+        "total_tokens": 13196
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer while providing additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 297
+      },
+      "judge_duration_ms": 1917.74
+    },
+    {
+      "qa_index": 29,
+      "question": "When did James depart for his trip to Canada?",
+      "answer": "James departed for his trip to Toronto, Canada, on the evening of July 11, 2022.",
+      "golden_answer": "July 11, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D16:9"
+      ],
+      "response_duration_ms": 2033.05,
+      "search_duration_ms": 1343.57,
+      "token_usage": {
+        "prompt_tokens": 12285,
+        "completion_tokens": 618,
+        "thoughts_tokens": 0,
+        "total_tokens": 12903
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date of July 11, 2022, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 315
+      },
+      "judge_duration_ms": 874.61
+    },
+    {
+      "qa_index": 31,
+      "question": "How many days did James plan to spend on his trip in Canada?",
+      "answer": "James planned to spend 9 days on his trip to Canada. He departed for Toronto on the evening of July 11, 2022, and returned on July 20, 2022. During this trip, he also planned to visit Vancouver and potentially other destinations.",
+      "golden_answer": "19 days",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D16:9",
+        "D16:13"
+      ],
+      "response_duration_ms": 2443.46,
+      "search_duration_ms": 1709.24,
+      "token_usage": {
+        "prompt_tokens": 12229,
+        "completion_tokens": 627,
+        "thoughts_tokens": 0,
+        "total_tokens": 12856
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer states 9 days, which contradicts the gold answer of 19 days.",
+      "judge_token_usage": {
+        "prompt_tokens": 313,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 344
+      },
+      "judge_duration_ms": 1525.14
+    },
+    {
+      "qa_index": 32,
+      "question": "Where was James at on July 12, 2022?",
+      "answer": "On July 12, 2022, James was in **Nuuk, Greenland**. Although he had initially planned to visit Toronto and Vancouver starting on July 11, 2022, he later confirmed to John that he spent a significant portion of his July 2022 trip in Nuuk, Greenland, which he successfully added to his travel bucket list.",
+      "golden_answer": "Toronto, Canada",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D16:9"
+      ],
+      "response_duration_ms": 3681.38,
+      "search_duration_ms": 1749.06,
+      "token_usage": {
+        "prompt_tokens": 11475,
+        "completion_tokens": 753,
+        "thoughts_tokens": 0,
+        "total_tokens": 12228
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer explicitly states a location that contradicts the gold answer provided.",
+      "judge_token_usage": {
+        "prompt_tokens": 333,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 359
+      },
+      "judge_duration_ms": 1172.49
+    },
+    {
+      "qa_index": 34,
+      "question": "Which countries did James visit in July 2022?",
+      "answer": "In July 2022, James visited **Canada** (specifically the cities of **Toronto** and **Vancouver**) and **Greenland** (specifically the city of **Nuuk**). He departed for his trip to Canada on July 11, 2022, and returned on July 20, 2022, noting that the Canadian trip marked his fourth country visited, followed by his successful addition of Greenland to his travel bucket list.",
+      "golden_answer": "Canada, Greenland",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D16:9",
+        "D17:22"
+      ],
+      "response_duration_ms": 3002.98,
+      "search_duration_ms": 1430.74,
+      "token_usage": {
+        "prompt_tokens": 11663,
+        "completion_tokens": 864,
+        "thoughts_tokens": 0,
+        "total_tokens": 12527
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies both Canada and Greenland as the countries visited in July 2022.",
+      "judge_token_usage": {
+        "prompt_tokens": 347,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 380
+      },
+      "judge_duration_ms": 17337.95
+    },
+    {
+      "qa_index": 37,
+      "question": "When did John spend time with his sister and dogs?",
+      "answer": "Based on the available episodic memories, there is no record of John spending time with a sister or dogs. The memories indicate that it is **James** who spends time with his sister and his two dogs. James spent time relaxing with his sister and dogs in **Nuuk, Greenland**, on **July 21, 2022**, and he also went on a road trip with his family and dogs starting on **November 4, 2022**.",
+      "golden_answer": "July 21, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D17:28"
+      ],
+      "response_duration_ms": 5211.43,
+      "search_duration_ms": 1403.62,
+      "token_usage": {
+        "prompt_tokens": 11987,
+        "completion_tokens": 799,
+        "thoughts_tokens": 0,
+        "total_tokens": 12786
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that the event occurred on July 21, 2022, while clarifying that the person involved was James rather than John.",
+      "judge_token_usage": {
+        "prompt_tokens": 351,
+        "completion_tokens": 45,
+        "thoughts_tokens": 0,
+        "total_tokens": 396
+      },
+      "judge_duration_ms": 7488.15
+    },
+    {
+      "qa_index": 38,
+      "question": "What happened to John's job situation in 2022?",
+      "answer": "In 2022, John underwent a major career shift. In April 2022, he was balancing an IT job with freelance programming work. Although he secured a \"dream job\" in June 2022 (starting in July 2022), he ultimately decided to leave his IT career of three years on August 6, 2022, to pursue his passion for the gaming industry. Following this, he focused on becoming an organizer for computer game tournaments (such as CS:GO and Fortnite), completed his first 2D mobile game, and on October 3, 2022, began a volunteer role as a programming mentor at a game development non-profit.",
+      "golden_answer": "quit his IT Job, secured his dream job, aspires to become an eSports competition organizer",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D4:36",
+        "D18:1",
+        "D18:7"
+      ],
+      "response_duration_ms": 3899.62,
+      "search_duration_ms": 1601.47,
+      "token_usage": {
+        "prompt_tokens": 10820,
+        "completion_tokens": 1118,
+        "thoughts_tokens": 0,
+        "total_tokens": 11938
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer accurately covers all the key points of the gold answer, including quitting his IT job, securing his dream job, and his aspiration to organize eSports competitions.",
+      "judge_token_usage": {
+        "prompt_tokens": 415,
+        "completion_tokens": 46,
+        "thoughts_tokens": 0,
+        "total_tokens": 461
+      },
+      "judge_duration_ms": 1144.34
+    },
+    {
+      "qa_index": 39,
+      "question": "When did John start his job in IT?",
+      "answer": "John started his IT job in August 2019, as he left the position on August 6, 2022, after working there for three years.",
+      "golden_answer": "2019",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D18:1"
+      ],
+      "response_duration_ms": 2255.2,
+      "search_duration_ms": 1700.52,
+      "token_usage": {
+        "prompt_tokens": 11358,
+        "completion_tokens": 499,
+        "thoughts_tokens": 0,
+        "total_tokens": 11857
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies 2019 as the year John started his job.",
+      "judge_token_usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 314
+      },
+      "judge_duration_ms": 848.7
+    },
+    {
+      "qa_index": 40,
+      "question": "What kind of tricks do James's pets know?",
+      "answer": "James's dogs are trained to perform the following tricks: sit, stay, paw, and rollover. James noted on March 20, 2022, that he invested significant time training them and that they learned these tricks quickly.",
+      "golden_answer": "swimming, catching frisbees, balancing on a skateboard, sit, stay, paw, and rollover",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:17",
+        "D14:17",
+        "D14:23",
+        "D17:16"
+      ],
+      "response_duration_ms": 2446.7,
+      "search_duration_ms": 1349.46,
+      "token_usage": {
+        "prompt_tokens": 12312,
+        "completion_tokens": 444,
+        "thoughts_tokens": 0,
+        "total_tokens": 12756
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer omits several key tricks mentioned in the gold answer, specifically swimming, catching frisbees, and balancing on a skateboard.",
+      "judge_token_usage": {
+        "prompt_tokens": 314,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 353
+      },
+      "judge_duration_ms": 1813.12
+    },
+    {
+      "qa_index": 41,
+      "question": "When did James meet Samantha?",
+      "answer": "James met Samantha on August 9, 2022, during a beach outing.",
+      "golden_answer": "August 9, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D19:12"
+      ],
+      "response_duration_ms": 2400.7,
+      "search_duration_ms": 1399.99,
+      "token_usage": {
+        "prompt_tokens": 12736,
+        "completion_tokens": 635,
+        "thoughts_tokens": 0,
+        "total_tokens": 13371
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date specified in the gold answer while providing additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 297
+      },
+      "judge_duration_ms": 2200.93
+    },
+    {
+      "qa_index": 42,
+      "question": "When did James take his 3 dogs to the beach?",
+      "answer": "James took his three dogs to the beach on August 9, 2022.",
+      "golden_answer": "August 9, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D19:12"
+      ],
+      "response_duration_ms": 7471.52,
+      "search_duration_ms": 1669.14,
+      "token_usage": {
+        "prompt_tokens": 12226,
+        "completion_tokens": 497,
+        "thoughts_tokens": 0,
+        "total_tokens": 12723
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer matches the date provided in the gold answer exactly.",
+      "judge_token_usage": {
+        "prompt_tokens": 274,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 299
+      },
+      "judge_duration_ms": 709.82
+    },
+    {
+      "qa_index": 43,
+      "question": "When did John plan his next meeting with his siblings?",
+      "answer": "John planned his next gaming night with his siblings for September 2022.",
+      "golden_answer": "In September, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D20:17"
+      ],
+      "response_duration_ms": 3359.9,
+      "search_duration_ms": 1609.06,
+      "token_usage": {
+        "prompt_tokens": 12838,
+        "completion_tokens": 553,
+        "thoughts_tokens": 0,
+        "total_tokens": 13391
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date specified in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 270,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 295
+      },
+      "judge_duration_ms": 10292.82
+    },
+    {
+      "qa_index": 45,
+      "question": "What kind of beer does McGee's bar serve?",
+      "answer": "McGee's Pub (also referred to as McGee's bar) serves stout beer, light beer, and lager beer.",
+      "golden_answer": "Stout, lager",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D21:15",
+        "D21:17",
+        "D23:3"
+      ],
+      "response_duration_ms": 2972.96,
+      "search_duration_ms": 1546.43,
+      "token_usage": {
+        "prompt_tokens": 13325,
+        "completion_tokens": 596,
+        "thoughts_tokens": 0,
+        "total_tokens": 13921
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the types of beer mentioned in the gold answer, even though it includes an additional category.",
+      "judge_token_usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 308
+      },
+      "judge_duration_ms": 1541.77
+    },
+    {
+      "qa_index": 46,
+      "question": "When did John and James meet at McGee's bar?",
+      "answer": "John and James met at McGee's Pub on Saturday, August 27, 2022. This meeting was arranged during a conversation on August 26, 2022, after James suggested the location and reassured John that the pub served light beers in addition to stout.",
+      "golden_answer": "August 27, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D21:18"
+      ],
+      "response_duration_ms": 9777.27,
+      "search_duration_ms": 1622.31,
+      "token_usage": {
+        "prompt_tokens": 12156,
+        "completion_tokens": 753,
+        "thoughts_tokens": 0,
+        "total_tokens": 12909
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date of the meeting as August 27, 2022, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 317,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 356
+      },
+      "judge_duration_ms": 964.09
+    },
+    {
+      "qa_index": 47,
+      "question": "When did James ask Samantha to be his girlfriend?",
+      "answer": "James asked Samantha to be his girlfriend on September 3, 2022.",
+      "golden_answer": "September 3, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:1"
+      ],
+      "response_duration_ms": 4188.16,
+      "search_duration_ms": 1590.26,
+      "token_usage": {
+        "prompt_tokens": 13284,
+        "completion_tokens": 468,
+        "thoughts_tokens": 0,
+        "total_tokens": 13752
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer matches the date provided in the gold answer exactly.",
+      "judge_token_usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 296
+      },
+      "judge_duration_ms": 1348.17
+    },
+    {
+      "qa_index": 48,
+      "question": "When did James, Samantha and John go to the baseball game together?",
+      "answer": "James invited John to join him and Samantha at a baseball game on September 11, 2022, for the purpose of introducing them. While John enthusiastically accepted this invitation on September 4, 2022, the provided episodic memories do not contain a follow-up confirmation that the three of them successfully attended the game together.",
+      "golden_answer": "September 11, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:5",
+        "D23:6"
+      ],
+      "response_duration_ms": 2724.5,
+      "search_duration_ms": 1635.76,
+      "token_usage": {
+        "prompt_tokens": 12948,
+        "completion_tokens": 674,
+        "thoughts_tokens": 0,
+        "total_tokens": 13622
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer explicitly states that there is no confirmation the three of them attended the game, which contradicts the premise of the question and the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 330,
+        "completion_tokens": 42,
+        "thoughts_tokens": 0,
+        "total_tokens": 372
+      },
+      "judge_duration_ms": 1098.19
+    },
+    {
+      "qa_index": 49,
+      "question": "What gaming equipments did John buy or refurbish?",
+      "answer": "John refurbished his gaming desk and organized his workspace, which included adding wall lighting by August 10, 2022. By August 21, 2022, he had acquired a gaming PC with a powerful graphics card, a gaming chair, a keyboard, and a headset. Subsequently, on September 4, 2022, John specified that he had purchased new Sennheiser headphones and a Logitech mouse to further enhance his gaming skills.",
+      "golden_answer": "Sennheiser headphones, Logitech mouse, gaming desk",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D23:8",
+        "D23:10",
+        "D20:9"
+      ],
+      "response_duration_ms": 7641.63,
+      "search_duration_ms": 1316.13,
+      "token_usage": {
+        "prompt_tokens": 12618,
+        "completion_tokens": 882,
+        "thoughts_tokens": 0,
+        "total_tokens": 13500
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the Sennheiser headphones, Logitech mouse, and gaming desk mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 349,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 383
+      },
+      "judge_duration_ms": 1744.22
+    },
+    {
+      "qa_index": 50,
+      "question": "When did James start taking cooking classes?",
+      "answer": "James started taking cooking classes on September 2, 2022.",
+      "golden_answer": "September 2, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:13"
+      ],
+      "response_duration_ms": 3197.12,
+      "search_duration_ms": 1416.8,
+      "token_usage": {
+        "prompt_tokens": 12087,
+        "completion_tokens": 478,
+        "thoughts_tokens": 0,
+        "total_tokens": 12565
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer matches the date provided in the gold answer exactly.",
+      "judge_token_usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 292
+      },
+      "judge_duration_ms": 799.73
+    },
+    {
+      "qa_index": 51,
+      "question": "Which new games did John start play during the course of the conversation with James?",
+      "answer": "During the course of his conversations with James, John started playing the following games:\n\n*   **Futuristic Dystopian RPG:** Mentioned on April 12, 2022 (with a bug encountered on April 11, 2022).\n*   **Assassin's Creed Valhalla:** Mentioned on April 29, 2022.\n*   **Social Deduction Game:** John described playing a game with friends involving identifying impostors on April 29, 2022.\n*   **Chess:** John revealed he started playing chess to improve his strategic thinking on July 22, 2022.\n*   **The Witcher 3:** John confirmed he was hooked on this RPG on August 10, 2022.\n*   **Dungeons of the Dragon:** A board game John tried on September 11, 2022 (mentioned on September 18, 2022).\n*   **FIFA 23:** John expressed his enthusiasm for this football game on November 5, 2022.",
+      "golden_answer": "AC Valhalla, Witcher 3, FIFA 23, Dungeons of the Dragons, futuristic dystopian game",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D5:4",
+        "D19:7",
+        "D30:14",
+        "D24:1",
+        "D24:3",
+        "D8:20"
+      ],
+      "response_duration_ms": 3491.27,
+      "search_duration_ms": 1640.34,
+      "token_usage": {
+        "prompt_tokens": 12829,
+        "completion_tokens": 1075,
+        "thoughts_tokens": 0,
+        "total_tokens": 13904
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the games listed in the gold answer, even though it also includes additional games not mentioned in the gold standard.",
+      "judge_token_usage": {
+        "prompt_tokens": 511,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 550
+      },
+      "judge_duration_ms": 3921.19
+    },
+    {
+      "qa_index": 52,
+      "question": "When did John start working on his 2D Adventure mobile game?",
+      "answer": "John started working on his 2D adventure mobile game several months prior to September 20, 2022, placing the start of his development work in approximately May or June 2022.",
+      "golden_answer": "approximately summer of 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D25:9"
+      ],
+      "response_duration_ms": 2225.57,
+      "search_duration_ms": 1560.91,
+      "token_usage": {
+        "prompt_tokens": 12685,
+        "completion_tokens": 537,
+        "thoughts_tokens": 0,
+        "total_tokens": 13222
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer provides a timeframe of May or June 2022, which aligns with the gold answer of approximately summer 2022.",
+      "judge_token_usage": {
+        "prompt_tokens": 300,
+        "completion_tokens": 43,
+        "thoughts_tokens": 0,
+        "total_tokens": 343
+      },
+      "judge_duration_ms": 5668.52
+    },
+    {
+      "qa_index": 53,
+      "question": "How long did it take for James to complete his Witcher-inspired game?",
+      "answer": "James began working on his *Witcher 3*-inspired project on April 14, 2022, and officially released his first game to the gaming community on October 13, 2022. This development process took approximately 6 months to complete.",
+      "golden_answer": "six months",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:1",
+        "D27:2"
+      ],
+      "response_duration_ms": 3048.25,
+      "search_duration_ms": 1622.18,
+      "token_usage": {
+        "prompt_tokens": 13202,
+        "completion_tokens": 909,
+        "thoughts_tokens": 0,
+        "total_tokens": 14111
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the duration as approximately 6 months, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 310,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 340
+      },
+      "judge_duration_ms": 2521.63
+    },
+    {
+      "qa_index": 54,
+      "question": "What kind of programming-related events has John hosted?",
+      "answer": "John has hosted the following programming and gaming-related events:\n\n1.  **Charity CS:GO Tournament (May 7, 2022):** John organized a tournament for the game *CS:GO* with his friends. The event successfully raised money for a local dog shelter and provided food for homeless people.\n2.  **Online Programming Competition (October 6–12, 2022):** John and his programmer friends organized an online competition, which John described as an \"awesome opportunity\" for participants to showcase their coding skills.\n3.  **Programming Seminar (October 14–20, 2022):** John organized a seminar for developers to share knowledge, discuss programming approaches, and exchange strategies. He found the high turnout and the ability to share his expertise fulfilling.\n4.  **Charity Gaming Tournament (October 29, 2022):** John hosted a gaming tournament where he and his friends played *Fortnite*, *Overwatch*, and *Apex Legends*. The event was held to raise funds for a children's hospital.",
+      "golden_answer": "online programming competition, programming seminar",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D27:1",
+        "D28:6"
+      ],
+      "response_duration_ms": 3014.91,
+      "search_duration_ms": 1312.69,
+      "token_usage": {
+        "prompt_tokens": 12181,
+        "completion_tokens": 1050,
+        "thoughts_tokens": 0,
+        "total_tokens": 13231
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies both the online programming competition and the programming seminar mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 484,
+        "completion_tokens": 32,
+        "thoughts_tokens": 0,
+        "total_tokens": 516
+      },
+      "judge_duration_ms": 820.08
+    },
+    {
+      "qa_index": 55,
+      "question": "When did John and his programming friends host an online programming competition?",
+      "answer": "John and his programmer friends hosted an online programming competition during the week of October 6-12, 2022.",
+      "golden_answer": "Last week before 13 October 2022.",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D27:1"
+      ],
+      "response_duration_ms": 5002.58,
+      "search_duration_ms": 1485.48,
+      "token_usage": {
+        "prompt_tokens": 12337,
+        "completion_tokens": 503,
+        "thoughts_tokens": 0,
+        "total_tokens": 12840
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer accurately reflects the timeframe of 'last week before 13 October 2022' by specifying the dates October 6-12, 2022.",
+      "judge_token_usage": {
+        "prompt_tokens": 287,
+        "completion_tokens": 51,
+        "thoughts_tokens": 0,
+        "total_tokens": 338
+      },
+      "judge_duration_ms": 6530.7
+    },
+    {
+      "qa_index": 56,
+      "question": "Which of James's family members have visited him in the last year?",
+      "answer": "In the last year (2022), two of James's family members have visited him:\n\n1. **James's sister**: She visited James in Nuuk, Greenland, where they spent time relaxing together on **July 21, 2022**.\n2. **James's mother**: She visited James on **October 19, 2022**, accompanied by her army friend.",
+      "golden_answer": "mother, sister",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D17:28",
+        "D28:19"
+      ],
+      "response_duration_ms": 3953.52,
+      "search_duration_ms": 1592.57,
+      "token_usage": {
+        "prompt_tokens": 11929,
+        "completion_tokens": 740,
+        "thoughts_tokens": 0,
+        "total_tokens": 12669
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the mother and sister as the family members who visited James within the specified timeframe.",
+      "judge_token_usage": {
+        "prompt_tokens": 341,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 374
+      },
+      "judge_duration_ms": 1050.35
+    },
+    {
+      "qa_index": 57,
+      "question": "When did James' mother and her friend visit him?",
+      "answer": "James's mother and her army friend visited him on October 19, 2022.",
+      "golden_answer": "October 19, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D28:19"
+      ],
+      "response_duration_ms": 11065.13,
+      "search_duration_ms": 1385.08,
+      "token_usage": {
+        "prompt_tokens": 11985,
+        "completion_tokens": 601,
+        "thoughts_tokens": 0,
+        "total_tokens": 12586
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 277,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 302
+      },
+      "judge_duration_ms": 928.66
+    },
+    {
+      "qa_index": 58,
+      "question": "When did James try Cyberpunk 2077 game?",
+      "answer": "James tried playing Cyberpunk 2077 on October 20, 2022.",
+      "golden_answer": "October 20, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D28:27"
+      ],
+      "response_duration_ms": 2236.3,
+      "search_duration_ms": 1500.58,
+      "token_usage": {
+        "prompt_tokens": 13104,
+        "completion_tokens": 588,
+        "thoughts_tokens": 0,
+        "total_tokens": 13692
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer matches the date provided in the gold answer exactly.",
+      "judge_token_usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 304
+      },
+      "judge_duration_ms": 811.86
+    },
+    {
+      "qa_index": 59,
+      "question": "When did John and his gaming friends organize the charity tournament?",
+      "answer": "John and his friends organized two charity gaming tournaments in 2022:\n1. **May 7, 2022:** A charity tournament for **CS:GO**, which raised funds for a local dog shelter near John's residence.\n2. **October 29, 2022:** A charity tournament featuring **Fortnite**, **Overwatch**, and **Apex Legends**, which raised funds for a children's hospital.",
+      "golden_answer": "On the night of October 30 to 31, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D29:1"
+      ],
+      "response_duration_ms": 5690.03,
+      "search_duration_ms": 1585.7,
+      "token_usage": {
+        "prompt_tokens": 11981,
+        "completion_tokens": 732,
+        "thoughts_tokens": 0,
+        "total_tokens": 12713
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer provides a date of October 29, 2022, which does not match the gold standard date of October 30-31, 2022.",
+      "judge_token_usage": {
+        "prompt_tokens": 359,
+        "completion_tokens": 53,
+        "thoughts_tokens": 0,
+        "total_tokens": 412
+      },
+      "judge_duration_ms": 924.52
+    },
+    {
+      "qa_index": 60,
+      "question": "What games has John played with his friends at charity tournaments?",
+      "answer": "John has played the following games with his friends at charity tournaments:\n*   **CS:GO**: Played during a charity tournament held on May 7, 2022.\n*   **Fortnite, Overwatch, and Apex Legends**: Played during a charity tournament held on October 29, 2022.",
+      "golden_answer": "CS:GO, Fortnite, Overwatch and Apex Legends",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D10:4",
+        "D29:1",
+        "D29:3"
+      ],
+      "response_duration_ms": 4615.71,
+      "search_duration_ms": 1381.14,
+      "token_usage": {
+        "prompt_tokens": 12084,
+        "completion_tokens": 679,
+        "thoughts_tokens": 0,
+        "total_tokens": 12763
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies all four games listed in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 325,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 351
+      },
+      "judge_duration_ms": 933.92
+    },
+    {
+      "qa_index": 61,
+      "question": "What was James' big moment with Samantha in October 2023?",
+      "answer": "Based on the provided episodic memories, there is no record of a \"big moment\" for James and Samantha in October 2023. However, the records confirm that in **October 2022**, James and Samantha made the significant decision to move in together. \n\nDuring a conversation on **October 30, 2022 (at 11:44 PM UTC)** and continuing into **October 31, 2022**, James shared this news with John. They mutually decided to rent an apartment specifically located near **McGee's bar**, as their shared love for that location was a key factor in their decision.",
+      "golden_answer": "They decided to live together and rented an apartment not far from McGee's bar.",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D29:8",
+        "D29:10"
+      ],
+      "response_duration_ms": 4756.69,
+      "search_duration_ms": 1711.31,
+      "token_usage": {
+        "prompt_tokens": 12228,
+        "completion_tokens": 822,
+        "thoughts_tokens": 0,
+        "total_tokens": 13050
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the event but notes a discrepancy in the year, correctly identifying that the event occurred in 2022 rather than 2023 as asked.",
+      "judge_token_usage": {
+        "prompt_tokens": 405,
+        "completion_tokens": 49,
+        "thoughts_tokens": 0,
+        "total_tokens": 454
+      },
+      "judge_duration_ms": 1165.21
+    },
+    {
+      "qa_index": 62,
+      "question": "How long did James and Samantha date for before deciding to move in together?",
+      "answer": "James and Samantha met on August 9, 2022, and officially became a couple on September 3, 2022. They decided to move in together on October 31, 2022, meaning they had been dating for approximately 1 month and 28 days (or 8 weeks) before choosing to live together.",
+      "golden_answer": "nearly three months",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D19:14",
+        "D29:8",
+        "D29:10"
+      ],
+      "response_duration_ms": 2579.95,
+      "search_duration_ms": 1583.18,
+      "token_usage": {
+        "prompt_tokens": 11520,
+        "completion_tokens": 791,
+        "thoughts_tokens": 0,
+        "total_tokens": 12311
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer provides a specific duration of approximately 8 weeks, which is consistent with the gold answer of 'nearly three months'.",
+      "judge_token_usage": {
+        "prompt_tokens": 328,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 367
+      },
+      "judge_duration_ms": 2190.09
+    },
+    {
+      "qa_index": 63,
+      "question": "When did James, his family and his dogs start on a road trip together?",
+      "answer": "James, his family, and his dogs started their road trip on November 4, 2022.",
+      "golden_answer": "November 4, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D30:1"
+      ],
+      "response_duration_ms": 3012.41,
+      "search_duration_ms": 1594.94,
+      "token_usage": {
+        "prompt_tokens": 12092,
+        "completion_tokens": 554,
+        "thoughts_tokens": 0,
+        "total_tokens": 12646
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer matches the date provided in the gold answer exactly.",
+      "judge_token_usage": {
+        "prompt_tokens": 282,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 307
+      },
+      "judge_duration_ms": 2838.59
+    },
+    {
+      "qa_index": 64,
+      "question": "How long did John practice chess for before winning the chess tournament?",
+      "answer": "John practiced chess for approximately 3 months and 1 week (roughly 102 days) before winning the regional chess tournament. He had \"recently started\" playing the game as of his conversation with James on July 22, 2022, and achieved his victory on November 1, 2022.",
+      "golden_answer": "nearly four months",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D17:1",
+        "D30:2",
+        "D30:4"
+      ],
+      "response_duration_ms": 4387.05,
+      "search_duration_ms": 1560.02,
+      "token_usage": {
+        "prompt_tokens": 11829,
+        "completion_tokens": 679,
+        "thoughts_tokens": 0,
+        "total_tokens": 12508
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer provides a specific duration that is equivalent to the gold answer of 'nearly four months'.",
+      "judge_token_usage": {
+        "prompt_tokens": 319,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 352
+      },
+      "judge_duration_ms": 4384.43
+    },
+    {
+      "qa_index": 65,
+      "question": "When did James and his family visit Mark and Josh?",
+      "answer": "James and his family visited his friends Mark and Josh between November 4, 2022, and November 7, 2022, during their family road trip.",
+      "golden_answer": "November 7, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D31:1"
+      ],
+      "response_duration_ms": 2657.02,
+      "search_duration_ms": 1402.84,
+      "token_usage": {
+        "prompt_tokens": 13306,
+        "completion_tokens": 704,
+        "thoughts_tokens": 0,
+        "total_tokens": 14010
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes the specific date mentioned in the gold answer as the conclusion of the visit.",
+      "judge_token_usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 323
+      },
+      "judge_duration_ms": 2486.51
+    },
+    {
+      "qa_index": 66,
+      "question": "When did John work with a game developer on a project?",
+      "answer": "John revealed on November 7, 2022, that he had worked with a game developer to create an online board game. During this conversation, he shared a photo of a wooden board game featuring four wooden pieces and four colored balls, describing the collaboration as an incredible experience. As of that date, the project was nearing the release of a demo.",
+      "golden_answer": "November 5-6, 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D31:2"
+      ],
+      "response_duration_ms": 4677.32,
+      "search_duration_ms": 1497.77,
+      "token_usage": {
+        "prompt_tokens": 12889,
+        "completion_tokens": 674,
+        "thoughts_tokens": 0,
+        "total_tokens": 13563
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer mentions the project but fails to provide the specific dates (November 5-6, 2022) when the work occurred, instead citing the date the information was revealed.",
+      "judge_token_usage": {
+        "prompt_tokens": 330,
+        "completion_tokens": 52,
+        "thoughts_tokens": 0,
+        "total_tokens": 382
+      },
+      "judge_duration_ms": 942.3
+    }
+  ],
+  "locomo_exp_user_7": [
+    {
+      "qa_index": 0,
+      "question": "What kind of project was Jolene working on in the beginning of January 2023?",
+      "answer": "In the beginning of January 2023, Jolene was working on a demanding electrical engineering project, which she successfully completed during the week of January 16-22, 2023.",
+      "golden_answer": "electricity engineering project",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:2"
+      ],
+      "response_duration_ms": 2633.74,
+      "search_duration_ms": 1799.51,
+      "token_usage": {
+        "prompt_tokens": 11212,
+        "completion_tokens": 590,
+        "thoughts_tokens": 0,
+        "total_tokens": 11802
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the project as an electrical engineering project, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 301,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 331
+      },
+      "judge_duration_ms": 934.04
+    },
+    {
+      "qa_index": 1,
+      "question": "Which of Deborah`s family and friends have passed away?",
+      "answer": "Deborah has experienced the loss of the following family members and friends:\n- **Her mother:** Passed away a few years prior to 2023.\n- **Her father:** Passed away on January 25, 2023.\n- **Her close friend, Karlie:** Passed away on February 15, 2023.",
+      "golden_answer": "mother, father, her friend Karlie",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:5",
+        "D2:1",
+        "D6:4"
+      ],
+      "response_duration_ms": 5516.18,
+      "search_duration_ms": 1427.29,
+      "token_usage": {
+        "prompt_tokens": 12285,
+        "completion_tokens": 829,
+        "thoughts_tokens": 0,
+        "total_tokens": 13114
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the mother, father, and friend Karlie as the individuals who passed away.",
+      "judge_token_usage": {
+        "prompt_tokens": 330,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 363
+      },
+      "judge_duration_ms": 56988.56
+    },
+    {
+      "qa_index": 2,
+      "question": "When did Deborah`s mother pass away?",
+      "answer": "Deborah's mother passed away \"a few years ago\" relative to January 2023. The provided memories do not specify an exact calendar date for her death.",
+      "golden_answer": "a few years before 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:5"
+      ],
+      "response_duration_ms": 2358.27,
+      "search_duration_ms": 1292.17,
+      "token_usage": {
+        "prompt_tokens": 12770,
+        "completion_tokens": 651,
+        "thoughts_tokens": 0,
+        "total_tokens": 13421
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer accurately reflects the gold answer's timeframe and correctly notes the lack of a specific date.",
+      "judge_token_usage": {
+        "prompt_tokens": 287,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 320
+      },
+      "judge_duration_ms": 13802.23
+    },
+    {
+      "qa_index": 3,
+      "question": "When did Jolene`s mother pass away?",
+      "answer": "Jolene’s mother passed away in 2022.",
+      "golden_answer": "in 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:6"
+      ],
+      "response_duration_ms": 2238.56,
+      "search_duration_ms": 1585.9,
+      "token_usage": {
+        "prompt_tokens": 13145,
+        "completion_tokens": 443,
+        "thoughts_tokens": 0,
+        "total_tokens": 13588
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year of death as 2022, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 297
+      },
+      "judge_duration_ms": 2594.0
+    },
+    {
+      "qa_index": 4,
+      "question": "When did Jolene's mom gift her a pendant?",
+      "answer": "Jolene's mother gifted her the heart-shaped pendant in Paris in 2010.",
+      "golden_answer": "in 2010",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:8"
+      ],
+      "response_duration_ms": 2430.4,
+      "search_duration_ms": 1508.29,
+      "token_usage": {
+        "prompt_tokens": 12994,
+        "completion_tokens": 467,
+        "thoughts_tokens": 0,
+        "total_tokens": 13461
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2010 as the time the pendant was gifted.",
+      "judge_token_usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 32,
+        "thoughts_tokens": 0,
+        "total_tokens": 305
+      },
+      "judge_duration_ms": 1531.45
+    },
+    {
+      "qa_index": 6,
+      "question": "What symbolic gifts do Deborah and Jolene have from their mothers?",
+      "answer": "Both Deborah and Jolene possess symbolic jewelry gifted to them by their mothers, which serve as important keepsakes for maintaining a connection to their late parents:\n\n*   **Jolene's Gift:** Jolene has a **heart-shaped pendant with a bird on it**, which her mother gave her in **Paris** in **2010**. Jolene explains that the pendant symbolizes \"freedom\" and serves as a reminder to pursue her goals without being held back.\n*   **Deborah's Gift:** Deborah possesses a **gold chain necklace/amulet** that belonged to her mother. She wears this piece to feel a sense of closeness to her mother’s love and comfort, often bringing it with her when she visits the water near her mother’s old house. \n\nAdditionally, Deborah mentioned that their mutual acquaintance, **Anna**, also wears a pendant in memory of her mother, which has served as a point of connection between them. Both Deborah and Jolene view these items as vital sources of strength and emotional support.",
+      "golden_answer": "pendants",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:8",
+        "D1:9"
+      ],
+      "response_duration_ms": 2755.67,
+      "search_duration_ms": 1513.07,
+      "token_usage": {
+        "prompt_tokens": 13817,
+        "completion_tokens": 797,
+        "thoughts_tokens": 0,
+        "total_tokens": 14614
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that both women have pendants as symbolic gifts from their mothers.",
+      "judge_token_usage": {
+        "prompt_tokens": 459,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 488
+      },
+      "judge_duration_ms": 828.24
+    },
+    {
+      "qa_index": 7,
+      "question": "Which country were Jolene and her mother visiting in 2010?",
+      "answer": "In 2010, Jolene and her mother were visiting Paris, where her mother gave her a heart-shaped pendant with a bird on it.",
+      "golden_answer": "France",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D1:8"
+      ],
+      "response_duration_ms": 20490.54,
+      "search_duration_ms": 1598.49,
+      "token_usage": {
+        "prompt_tokens": 13357,
+        "completion_tokens": 467,
+        "thoughts_tokens": 0,
+        "total_tokens": 13824
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the location as Paris, which is in France, satisfying the requirement.",
+      "judge_token_usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 314
+      },
+      "judge_duration_ms": 1149.85
+    },
+    {
+      "qa_index": 8,
+      "question": "What helped Deborah find peace when grieving deaths of her loved ones?",
+      "answer": "Deborah finds peace when grieving the deaths of her loved ones through several consistent practices:\n\n*   **Nature and Environment:** She finds solace in her garden, specifically among her **roses and dahlias**, and by visiting her mother’s old house, where she sits by a window seat or on a bench to feel her mother's presence. She also frequents a park with a forest trail and a beach to practice yoga and meditation, which she describes as a \"reboot\" for her mental state.\n*   **Tangible Keepsakes:** She holds onto physical items that belonged to her mother, such as a **gold chain necklace (amulet)** and a **pendant**, which provide her with comfort and a sense of closeness. She also finds peace in looking at family albums and photos, such as her parents' **1993 wedding photo**.\n*   **Shared Experiences and Memories:** Deborah attends art shows, which she views as a shared experience with her late mother. She also finds comfort in reconnecting with her mother’s old friends to hear stories and reminisce.\n*   **Yoga and Community:** Following the loss of her father on **January 25, 2023**, and her friend **Karlie** on **February 15, 2023**, Deborah relied on yoga—a practice she began during a previous difficult time—to find strength and energy. She also finds support in her community and by sharing these memories with her friend **Jolene** and acquaintance **Anna**.",
+      "golden_answer": "yoga, old photos, the roses and dahlias in a flower garden, nature",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:15",
+        "D2:3",
+        "D6:4",
+        "D15:29"
+      ],
+      "response_duration_ms": 4618.3,
+      "search_duration_ms": 1497.06,
+      "token_usage": {
+        "prompt_tokens": 13356,
+        "completion_tokens": 1349,
+        "thoughts_tokens": 0,
+        "total_tokens": 14705
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer explicitly includes all the elements mentioned in the gold answer (yoga, old photos, roses and dahlias, and nature) while providing additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 578,
+        "completion_tokens": 44,
+        "thoughts_tokens": 0,
+        "total_tokens": 622
+      },
+      "judge_duration_ms": 2788.43
+    },
+    {
+      "qa_index": 9,
+      "question": "When did Deborah's father pass away?",
+      "answer": "Deborah's father passed away on January 25, 2023.",
+      "golden_answer": "January 25, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:1"
+      ],
+      "response_duration_ms": 2800.55,
+      "search_duration_ms": 1311.46,
+      "token_usage": {
+        "prompt_tokens": 11970,
+        "completion_tokens": 501,
+        "thoughts_tokens": 0,
+        "total_tokens": 12471
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date of death provided in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 27,
+        "thoughts_tokens": 0,
+        "total_tokens": 298
+      },
+      "judge_duration_ms": 2825.49
+    },
+    {
+      "qa_index": 10,
+      "question": "When was Deborah's parents' wedding?",
+      "answer": "Deborah's parents' wedding took place in 1993.",
+      "golden_answer": "in 1993",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:3"
+      ],
+      "response_duration_ms": 2073.27,
+      "search_duration_ms": 1217.52,
+      "token_usage": {
+        "prompt_tokens": 11998,
+        "completion_tokens": 379,
+        "thoughts_tokens": 0,
+        "total_tokens": 12377
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 1993, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 294
+      },
+      "judge_duration_ms": 2103.04
+    },
+    {
+      "qa_index": 12,
+      "question": "When did Deborah receive an appreciation letter from her community?",
+      "answer": "Deborah received the handwritten appreciation letter from her yoga group members on January 26, 2023.",
+      "golden_answer": "January 26, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:7"
+      ],
+      "response_duration_ms": 2285.59,
+      "search_duration_ms": 1565.03,
+      "token_usage": {
+        "prompt_tokens": 12055,
+        "completion_tokens": 619,
+        "thoughts_tokens": 0,
+        "total_tokens": 12674
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 303
+      },
+      "judge_duration_ms": 61013.16
+    },
+    {
+      "qa_index": 13,
+      "question": "What places give Deborah peace?",
+      "answer": "Deborah finds peace in several specific locations, which are primarily tied to nature, her late mother, or significant life events:\n\n*   **Her Old Home:** Specifically a window seat where she feels close to her late mother.\n*   **A Park Near Her House:** This location features a forest trail, a beach, and a special bench where she and her mother used to talk about life and dreams.\n*   **A Special Beach:** The site where she got married and discovered her love for surfing; she describes it as filled with joy and peace.\n*   **A Lake:** A spot with trees standing in the water, which she uses for reflection and emotional release.\n*   **Bali:** A travel destination she visited in 2022 that she found gorgeous and ideal for yoga.\n*   **Yoga Retreat Site:** A location near her mother's place where she attended a retreat in August 2023, which she described as a life-changing experience for connecting with nature and herself.",
+      "golden_answer": "sitting in a spot by the window in her Mom's house, sitting by the beach, Bali, forest trail in a nearby park",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:13",
+        "D4:34",
+        "D6:10",
+        "D19:17"
+      ],
+      "response_duration_ms": 34197.29,
+      "search_duration_ms": 1214.55,
+      "token_usage": {
+        "prompt_tokens": 13698,
+        "completion_tokens": 1035,
+        "thoughts_tokens": 0,
+        "total_tokens": 14733
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the locations mentioned in the gold answer, even though it provides additional context and locations.",
+      "judge_token_usage": {
+        "prompt_tokens": 476,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 510
+      },
+      "judge_duration_ms": 1171.59
+    },
+    {
+      "qa_index": 14,
+      "question": "What were Deborah's mother's hobbies?",
+      "answer": "Deborah's mother had several hobbies and passions, which included:\n\n*   **Reading:** She enjoyed sitting by the window seat in her old home every night to read books with a smile.\n*   **Travel:** Deborah identified travel as one of her mother's great passions.\n*   **Cooking:** Her mother had a deep passion for cooking meals that brought the family together; specifically, she used to bake pineapple birthday cakes for Deborah during her childhood.\n*   **Art:** Her mother had a strong interest in art, believing that it had the unique ability to evoke strong emotions and connect people.",
+      "golden_answer": "reading, traveling, art, cooking",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:17",
+        "D2:19",
+        "D12:3",
+        "D29:7"
+      ],
+      "response_duration_ms": 2250.74,
+      "search_duration_ms": 1224.72,
+      "token_usage": {
+        "prompt_tokens": 13577,
+        "completion_tokens": 546,
+        "thoughts_tokens": 0,
+        "total_tokens": 14123
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies all four hobbies listed in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 375,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 401
+      },
+      "judge_duration_ms": 48393.89
+    },
+    {
+      "qa_index": 17,
+      "question": "When did Jolene buy her pet Seraphim?",
+      "answer": "Jolene bought her pet snake, Seraphim, in Paris in January 2022.",
+      "golden_answer": "in 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:24"
+      ],
+      "response_duration_ms": 116090.71,
+      "search_duration_ms": 1565.58,
+      "token_usage": {
+        "prompt_tokens": 11883,
+        "completion_tokens": 551,
+        "thoughts_tokens": 0,
+        "total_tokens": 12434
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2022 as the time of purchase.",
+      "judge_token_usage": {
+        "prompt_tokens": 272,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 302
+      },
+      "judge_duration_ms": 823.16
+    },
+    {
+      "qa_index": 19,
+      "question": "How many times has Jolene been to France?",
+      "answer": "Based on the available episodic memories, Jolene has mentioned being in France (specifically Paris) one time, which occurred in 2010 when her mother gave her a heart-shaped pendant with a bird on it. There is no record of any other trips to France.",
+      "golden_answer": "two times",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:24",
+        "D1:8"
+      ],
+      "response_duration_ms": 2187.73,
+      "search_duration_ms": 1432.91,
+      "token_usage": {
+        "prompt_tokens": 12058,
+        "completion_tokens": 542,
+        "thoughts_tokens": 0,
+        "total_tokens": 12600
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer contradicts the gold answer by stating she has only been there once, whereas the gold answer states she has been there twice.",
+      "judge_token_usage": {
+        "prompt_tokens": 302,
+        "completion_tokens": 39,
+        "thoughts_tokens": 0,
+        "total_tokens": 341
+      },
+      "judge_duration_ms": 1102.77
+    },
+    {
+      "qa_index": 20,
+      "question": "Which games have Jolene and her partner played together?",
+      "answer": "Jolene and her partner have played the following games together:\n- **\"Detroit\"**: Played on a console during the week of January 20-26, 2023.\n- **\"It Takes Two\"**: A cooperative team-strategy game they enjoy for bonding and tackling challenges together.\n- **\"Overcooked 2\"**: A cooperative game they play often, sometimes for bets; Jolene once won three large pizzas from a session of this game.",
+      "golden_answer": "Detroit, Walking Dead, Battlefield 1, It Takes Two, Overcooked 2",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:26",
+        "D2:30",
+        "D20:1",
+        "D15:10",
+        "D19:10"
+      ],
+      "response_duration_ms": 2915.29,
+      "search_duration_ms": 1483.9,
+      "token_usage": {
+        "prompt_tokens": 12365,
+        "completion_tokens": 750,
+        "thoughts_tokens": 0,
+        "total_tokens": 13115
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer omits 'Walking Dead' and 'Battlefield 1', which are included in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 362,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 398
+      },
+      "judge_duration_ms": 1406.02
+    },
+    {
+      "qa_index": 21,
+      "question": "When do Jolene and her partner plan to complete the game \"Walking Dead\"?",
+      "answer": "Jolene and her partner planned to play the game \"Walking Dead\" on February 4, 2023.",
+      "golden_answer": "Saturday after 27 January, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:30"
+      ],
+      "response_duration_ms": 2579.66,
+      "search_duration_ms": 1733.43,
+      "token_usage": {
+        "prompt_tokens": 11703,
+        "completion_tokens": 544,
+        "thoughts_tokens": 0,
+        "total_tokens": 12247
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "February 4, 2023, is the first Saturday after January 27, 2023, making the answer factually consistent with the gold standard.",
+      "judge_token_usage": {
+        "prompt_tokens": 287,
+        "completion_tokens": 49,
+        "thoughts_tokens": 0,
+        "total_tokens": 336
+      },
+      "judge_duration_ms": 737.35
+    },
+    {
+      "qa_index": 22,
+      "question": "When did Deborah meet Anna?",
+      "answer": "Deborah met her new neighbor, Anna, on January 31, 2023, during a yoga session in the park.",
+      "golden_answer": "31 January, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D3:4"
+      ],
+      "response_duration_ms": 3837.59,
+      "search_duration_ms": 1230.3,
+      "token_usage": {
+        "prompt_tokens": 11773,
+        "completion_tokens": 575,
+        "thoughts_tokens": 0,
+        "total_tokens": 12348
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 278,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 303
+      },
+      "judge_duration_ms": 890.62
+    },
+    {
+      "qa_index": 24,
+      "question": "What new yoga poses did Deborah try?",
+      "answer": "Deborah has documented trying three specific yoga poses:\n1. **Warrior II**: Practiced with her neighbor Anna in a dance studio on February 3, 2023.\n2. **Dancer Pose (Natarajasana)**: Performed on a beach on June 26, 2023.\n3. **Tree Pose**: Tried with friends during her yoga retreat on June 26, 2023.",
+      "golden_answer": "Warrior II, Dancer Pose (Natarajasana), Tree pose",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D4:14",
+        "D14:3",
+        "D14:15"
+      ],
+      "response_duration_ms": 111278.5,
+      "search_duration_ms": 1313.34,
+      "token_usage": {
+        "prompt_tokens": 11814,
+        "completion_tokens": 755,
+        "thoughts_tokens": 0,
+        "total_tokens": 12569
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies all three yoga poses mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 349,
+        "completion_tokens": 27,
+        "thoughts_tokens": 0,
+        "total_tokens": 376
+      },
+      "judge_duration_ms": 1494.18
+    },
+    {
+      "qa_index": 26,
+      "question": "Which book did Jolene read in January 2023?",
+      "answer": "In January 2023, Jolene read the book 'Avalanche' by Neal Stephenson. She completed the book in one sitting approximately two weeks before February 4, 2023, which corresponds to approximately January 21, 2023.",
+      "golden_answer": "Avalanche by Neal Stephenson",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D4:23"
+      ],
+      "response_duration_ms": 2350.33,
+      "search_duration_ms": 1572.38,
+      "token_usage": {
+        "prompt_tokens": 11040,
+        "completion_tokens": 582,
+        "thoughts_tokens": 0,
+        "total_tokens": 11622
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the book and author specified in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 309,
+        "completion_tokens": 27,
+        "thoughts_tokens": 0,
+        "total_tokens": 336
+      },
+      "judge_duration_ms": 717.92
+    },
+    {
+      "qa_index": 27,
+      "question": "When was Jolene in Bogota?",
+      "answer": "Jolene was in Bogota during the summer of 2022 for a vacation, as she shared a photo from that trip with Deborah on February 4, 2023.",
+      "golden_answer": "in summer 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D4:33"
+      ],
+      "response_duration_ms": 2191.73,
+      "search_duration_ms": 1371.1,
+      "token_usage": {
+        "prompt_tokens": 11799,
+        "completion_tokens": 461,
+        "thoughts_tokens": 0,
+        "total_tokens": 12260
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the time period specified in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 26,
+        "thoughts_tokens": 0,
+        "total_tokens": 315
+      },
+      "judge_duration_ms": 811.23
+    },
+    {
+      "qa_index": 29,
+      "question": "When did Jolene have a mini-retreat to reflect on her career?",
+      "answer": "Jolene attended a mini-retreat on February 1, 2023. This experience allowed her to assess her life and gain a fresh outlook, which subsequently boosted her confidence and led to progress on her engineering project, specifically regarding innovative solutions in green technology.",
+      "golden_answer": "Wednesday before 9 February, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D5:1"
+      ],
+      "response_duration_ms": 3011.04,
+      "search_duration_ms": 2359.4,
+      "token_usage": {
+        "prompt_tokens": 12696,
+        "completion_tokens": 604,
+        "thoughts_tokens": 0,
+        "total_tokens": 13300
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "February 1, 2023, is the Wednesday before February 9, 2023, making the answer factually consistent with the gold standard.",
+      "judge_token_usage": {
+        "prompt_tokens": 314,
+        "completion_tokens": 47,
+        "thoughts_tokens": 0,
+        "total_tokens": 361
+      },
+      "judge_duration_ms": 768.18
+    },
+    {
+      "qa_index": 30,
+      "question": "When did Jolene have a dinner and drinks with her friends?",
+      "answer": "Jolene had dinner and drinks with her friends on the evening of February 21, 2023.",
+      "golden_answer": "21 February, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:1"
+      ],
+      "response_duration_ms": 5216.34,
+      "search_duration_ms": 1627.09,
+      "token_usage": {
+        "prompt_tokens": 12005,
+        "completion_tokens": 511,
+        "thoughts_tokens": 0,
+        "total_tokens": 12516
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 306
+      },
+      "judge_duration_ms": 774.3
+    },
+    {
+      "qa_index": 31,
+      "question": "When was the last photo of Deborah and Karlie taken?",
+      "answer": "The last photo of Deborah and her friend Karlie was taken during a hiking trip in the summer of 2022. The photo depicts the two women riding a motorcycle on a dirt road.",
+      "golden_answer": "in summer 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:8"
+      ],
+      "response_duration_ms": 3496.31,
+      "search_duration_ms": 1545.5,
+      "token_usage": {
+        "prompt_tokens": 12798,
+        "completion_tokens": 551,
+        "thoughts_tokens": 0,
+        "total_tokens": 13349
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the time period as summer 2022, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 293,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 326
+      },
+      "judge_duration_ms": 988.45
+    },
+    {
+      "qa_index": 32,
+      "question": "When was Deborah in Bali?",
+      "answer": "Deborah visited Bali in 2022.",
+      "golden_answer": "in 2022",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D6:10"
+      ],
+      "response_duration_ms": 2413.57,
+      "search_duration_ms": 1560.44,
+      "token_usage": {
+        "prompt_tokens": 11345,
+        "completion_tokens": 522,
+        "thoughts_tokens": 0,
+        "total_tokens": 11867
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2022 as the time Deborah visited Bali, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 292
+      },
+      "judge_duration_ms": 627.0
+    },
+    {
+      "qa_index": 34,
+      "question": "Which year did Jolene and her partner start dating?",
+      "answer": "Jolene and her partner started dating in 2020. This is based on Jolene's statement on February 25, 2023, that they had been together for three years.",
+      "golden_answer": "2020",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D7:7"
+      ],
+      "response_duration_ms": 5925.96,
+      "search_duration_ms": 1682.2,
+      "token_usage": {
+        "prompt_tokens": 12182,
+        "completion_tokens": 567,
+        "thoughts_tokens": 0,
+        "total_tokens": 12749
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2020 and provides supporting context.",
+      "judge_token_usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 323
+      },
+      "judge_duration_ms": 3568.31
+    },
+    {
+      "qa_index": 35,
+      "question": "When did Deborah go for her first morning jog in a nearby park?",
+      "answer": "Deborah went for her first morning jog in a nearby park on February 24, 2023.",
+      "golden_answer": "24 February, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D7:18"
+      ],
+      "response_duration_ms": 2343.79,
+      "search_duration_ms": 1687.85,
+      "token_usage": {
+        "prompt_tokens": 13067,
+        "completion_tokens": 486,
+        "thoughts_tokens": 0,
+        "total_tokens": 13553
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 306
+      },
+      "judge_duration_ms": 667.93
+    },
+    {
+      "qa_index": 37,
+      "question": "When did Jolene take Seraphim to the park?",
+      "answer": "Jolene took her tamed snake, Seraphim, to the park on Sunday, February 26, 2023.",
+      "golden_answer": "Sunday before 2 March, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D8:8"
+      ],
+      "response_duration_ms": 2185.34,
+      "search_duration_ms": 1662.62,
+      "token_usage": {
+        "prompt_tokens": 11362,
+        "completion_tokens": 480,
+        "thoughts_tokens": 0,
+        "total_tokens": 11842
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "February 26, 2023, is the Sunday immediately preceding March 2, 2023, making the answer accurate.",
+      "judge_token_usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 43,
+        "thoughts_tokens": 0,
+        "total_tokens": 329
+      },
+      "judge_duration_ms": 2904.73
+    },
+    {
+      "qa_index": 38,
+      "question": "When did Deborah start the yoga class in the neighborhood?",
+      "answer": "Deborah started her neighborhood yoga class on Friday, March 10, 2023. She hosts the class weekly on Fridays for her neighbors.",
+      "golden_answer": "Friday before 13 March, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D9:5"
+      ],
+      "response_duration_ms": 2340.01,
+      "search_duration_ms": 1923.2,
+      "token_usage": {
+        "prompt_tokens": 11857,
+        "completion_tokens": 612,
+        "thoughts_tokens": 0,
+        "total_tokens": 12469
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "March 10, 2023, is the Friday immediately preceding March 13, 2023, making the answer accurate.",
+      "judge_token_usage": {
+        "prompt_tokens": 288,
+        "completion_tokens": 44,
+        "thoughts_tokens": 0,
+        "total_tokens": 332
+      },
+      "judge_duration_ms": 12621.68
+    },
+    {
+      "qa_index": 39,
+      "question": "What time management techniques do Deborah and Jolene use?",
+      "answer": "Deborah and Jolene utilize a variety of time management and organizational strategies to balance their workloads and personal well-being:\n\n**Jolene's Techniques:**\n*   **Pomodoro Technique:** Jolene uses this to manage study sessions, working in 25-minute intervals followed by 5-minute breaks.\n*   **Bullet Journaling:** She uses a bullet journal to track tasks and stay organized, often incorporating motivational quotes to maintain focus.\n*   **Systematic Scheduling:** She maintains a strict routine by systematically scheduling her classes, study time, and personal time.\n*   **Mindfulness and Breathing:** When feeling overwhelmed, she uses breathing exercises and meditation to regain clarity and calm.\n\n**Deborah's Techniques and Recommendations:**\n*   **Eisenhower Matrix:** Deborah uses this tool to categorize tasks into four quadrants based on urgency and importance to improve prioritization.\n*   **Task Decomposition:** She advises breaking large, overwhelming tasks into smaller, more manageable pieces.\n*   **Structured Planning:** She recommends using planners or schedulers to allocate specific times for studying and hobbies to ensure a healthy work-life balance.\n*   **Mindful Breathing:** Deborah suggests a daily practice of sitting for a few minutes with eyes closed, taking deep breaths, and focusing on the sensation of air entering and leaving the body to maintain calmness.",
+      "golden_answer": "the Pomodoro Technique - 25 minutes work and 5-minute break, scheduler or to-do list, The Eisenhower Matrix, bullet journal",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D10:4",
+        "D10:5",
+        "D10:6",
+        "D10:13",
+        "D18:3"
+      ],
+      "response_duration_ms": 56078.64,
+      "search_duration_ms": 2930.59,
+      "token_usage": {
+        "prompt_tokens": 12311,
+        "completion_tokens": 1020,
+        "thoughts_tokens": 0,
+        "total_tokens": 13331
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer accurately covers all the time management techniques mentioned in the gold answer, including the Pomodoro Technique, Eisenhower Matrix, bullet journaling, and scheduling/to-do lists.",
+      "judge_token_usage": {
+        "prompt_tokens": 550,
+        "completion_tokens": 48,
+        "thoughts_tokens": 0,
+        "total_tokens": 598
+      },
+      "judge_duration_ms": 1067.06
+    },
+    {
+      "qa_index": 41,
+      "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+      "answer": "Deborah and Jolene enhance their yoga practice through a multi-faceted approach:\n\n*   **Sensory and Atmospheric Enhancements:** They use candles and essential oils (specifically rosemary and lavender) to create a serene atmosphere. They also incorporate music, with Deborah recommending instrumental tracks like \"Savana\" and the album 'Sleep' for meditation.\n*   **Environmental Settings:** Both prioritize practicing in peaceful locations, including beaches, Mount Talkeetna, and nature-focused yoga retreats. Deborah also practices in her old home, specifically in a living room by a window.\n*   **Physical Techniques:** They utilize specific poses such as Warrior II, the Dancer Pose (Natarajasana), Savasana (corpse pose), and modified chair-based stretches for muscle relaxation.\n*   **Mental and Breathing Practices:** They employ mindful breathing (sitting with eyes closed and focusing on the sensation of air) and gentle yoga flows focused on grounding. Jolene has practiced yoga for three years to manage stress from her engineering studies, often using these techniques to recharge.\n*   **Community and Support:** They share routines, tutorial videos, and feedback on poses. Deborah also organizes workshops and sessions, such as the one she led for elderly people at a local care home between August 7-13, 2023, to foster community and shared growth.",
+      "golden_answer": "candles, music, essential oils",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D11:4",
+        "D11:7",
+        "D28:16",
+        "D28:18"
+      ],
+      "response_duration_ms": 8985.2,
+      "search_duration_ms": 1679.71,
+      "token_usage": {
+        "prompt_tokens": 12965,
+        "completion_tokens": 1484,
+        "thoughts_tokens": 0,
+        "total_tokens": 14449
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer explicitly includes the three elements mentioned in the gold answer (candles, music, and essential oils).",
+      "judge_token_usage": {
+        "prompt_tokens": 530,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 565
+      },
+      "judge_duration_ms": 1048.29
+    },
+    {
+      "qa_index": 43,
+      "question": "When did Deborah go for a bicycle ride with Anna?",
+      "answer": "Based on the available episodic memories, there is no record of Deborah going for a bicycle ride with Anna. Deborah and Anna have spent time together practicing yoga, running, sharing meals, and watching sunsets, but a bicycle ride is not mentioned. The only reference to a ride involving two people on a two-wheeled vehicle is a photo Deborah shared of herself and her friend Karlie riding a motorcycle on a dirt road.",
+      "golden_answer": "first week of April, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D12:1"
+      ],
+      "response_duration_ms": 3464.0,
+      "search_duration_ms": 1827.89,
+      "token_usage": {
+        "prompt_tokens": 12342,
+        "completion_tokens": 771,
+        "thoughts_tokens": 0,
+        "total_tokens": 13113
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer correctly identifies that there is no record of the requested event, contradicting the premise of the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 338,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 373
+      },
+      "judge_duration_ms": 8905.31
+    },
+    {
+      "qa_index": 44,
+      "question": "When did Deborah go to an art show with Anna?",
+      "answer": "The provided memories do not contain information indicating that Deborah went to an art show with Anna. Deborah mentioned attending an art show with \"a friend\" on April 9, 2023, but she did not identify this friend as Anna.",
+      "golden_answer": "on 9 April, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D12:1"
+      ],
+      "response_duration_ms": 7473.52,
+      "search_duration_ms": 1579.3,
+      "token_usage": {
+        "prompt_tokens": 11977,
+        "completion_tokens": 665,
+        "thoughts_tokens": 0,
+        "total_tokens": 12642
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that the provided information does not confirm the friend was Anna, despite the date matching.",
+      "judge_token_usage": {
+        "prompt_tokens": 305,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 339
+      },
+      "judge_duration_ms": 825.51
+    },
+    {
+      "qa_index": 45,
+      "question": "When did Jolene finish her robotics project?",
+      "answer": "The provided episodic memories do not state a specific completion date for the robotics project Jolene was working on as of February 1, 2023. Jolene worked on several distinct engineering projects throughout the year, including an electrical engineering project completed during the week of January 16-22, 2023, and a solar powered vehicle project that she finished in May 2023.",
+      "golden_answer": "May 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D13:1"
+      ],
+      "response_duration_ms": 3035.85,
+      "search_duration_ms": 1340.52,
+      "token_usage": {
+        "prompt_tokens": 11670,
+        "completion_tokens": 822,
+        "thoughts_tokens": 0,
+        "total_tokens": 12492
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer incorrectly attributes the May 2023 completion date to a solar-powered vehicle project rather than the robotics project mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 334,
+        "completion_tokens": 44,
+        "thoughts_tokens": 0,
+        "total_tokens": 378
+      },
+      "judge_duration_ms": 985.95
+    },
+    {
+      "qa_index": 46,
+      "question": "How long did Jolene work on the robotics project given to her by her Professor?",
+      "answer": "Jolene worked on the robotics project assigned by her engineering professor for approximately four months, starting from at least February 1, 2023, and concluding in May 2023.",
+      "golden_answer": "four months",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D3:1",
+        "D12:10",
+        "D13:1"
+      ],
+      "response_duration_ms": 2647.97,
+      "search_duration_ms": 1766.0,
+      "token_usage": {
+        "prompt_tokens": 11566,
+        "completion_tokens": 845,
+        "thoughts_tokens": 0,
+        "total_tokens": 12411
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the duration of four months as specified in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 323
+      },
+      "judge_duration_ms": 1065.54
+    },
+    {
+      "qa_index": 47,
+      "question": "When did Jolene do yoga at Talkeetna?",
+      "answer": "Jolene performed yoga on top of Mount Talkeetna on June 5, 2023.",
+      "golden_answer": "on 5 June, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D13:15"
+      ],
+      "response_duration_ms": 3194.88,
+      "search_duration_ms": 1642.28,
+      "token_usage": {
+        "prompt_tokens": 12110,
+        "completion_tokens": 513,
+        "thoughts_tokens": 0,
+        "total_tokens": 12623
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date as June 5, 2023, matching the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 277,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 312
+      },
+      "judge_duration_ms": 884.49
+    },
+    {
+      "qa_index": 50,
+      "question": "Which year did Jolene start practicing yoga?",
+      "answer": "Jolene started practicing yoga in 2020. She confirmed in conversations on June 6, 2023, and August 21, 2023, that she had been practicing yoga and meditation for three years to manage stress from her studies and work.",
+      "golden_answer": "2020",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D13:17"
+      ],
+      "response_duration_ms": 4615.62,
+      "search_duration_ms": 1310.6,
+      "token_usage": {
+        "prompt_tokens": 12324,
+        "completion_tokens": 551,
+        "thoughts_tokens": 0,
+        "total_tokens": 12875
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies 2020 as the year Jolene started practicing yoga.",
+      "judge_token_usage": {
+        "prompt_tokens": 307,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 338
+      },
+      "judge_duration_ms": 660.42
+    },
+    {
+      "qa_index": 51,
+      "question": "When did Jolene buy a new aquarium for Seraphim?",
+      "answer": "Jolene bought the new aquarium for her pet snake Seraphim on June 24, 2023.",
+      "golden_answer": "24 June, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D14:4"
+      ],
+      "response_duration_ms": 2066.17,
+      "search_duration_ms": 1573.61,
+      "token_usage": {
+        "prompt_tokens": 12574,
+        "completion_tokens": 491,
+        "thoughts_tokens": 0,
+        "total_tokens": 13065
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 282,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 307
+      },
+      "judge_duration_ms": 718.5
+    },
+    {
+      "qa_index": 52,
+      "question": "When did Jolene lose a lot of progress in her work?",
+      "answer": "Jolene lost all of her work due to a project crash during the week of July 25, 2023, to July 31, 2023.",
+      "golden_answer": "last week of July 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D16:2"
+      ],
+      "response_duration_ms": 2415.54,
+      "search_duration_ms": 1597.35,
+      "token_usage": {
+        "prompt_tokens": 11474,
+        "completion_tokens": 510,
+        "thoughts_tokens": 0,
+        "total_tokens": 11984
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the timeframe as the last week of July 2023.",
+      "judge_token_usage": {
+        "prompt_tokens": 295,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 326
+      },
+      "judge_duration_ms": 718.73
+    },
+    {
+      "qa_index": 53,
+      "question": "When did Jolene adopt her snake Susie?",
+      "answer": "Jolene adopted her snake, Susie, approximately two years prior to her conversations with Deborah in August and September 2023, placing the adoption in August or September 2021.",
+      "golden_answer": "in 2021",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D16:6",
+        "D28:26"
+      ],
+      "response_duration_ms": 2016.6,
+      "search_duration_ms": 1586.63,
+      "token_usage": {
+        "prompt_tokens": 11869,
+        "completion_tokens": 589,
+        "thoughts_tokens": 0,
+        "total_tokens": 12458
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the year 2021 as the time of adoption, consistent with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 325
+      },
+      "judge_duration_ms": 788.77
+    },
+    {
+      "qa_index": 54,
+      "question": "Which pet did Jolene adopt first - Susie or Seraphim?",
+      "answer": "Jolene adopted **Susie** first. According to the memories, Jolene has owned Susie for two years as of September 15, 2023, placing her adoption in approximately September 2021. In contrast, Jolene acquired her second snake, Seraphim, in 2022.",
+      "golden_answer": "Susie",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:24",
+        "D2:28",
+        "D16:6"
+      ],
+      "response_duration_ms": 10747.51,
+      "search_duration_ms": 1728.37,
+      "token_usage": {
+        "prompt_tokens": 11618,
+        "completion_tokens": 720,
+        "thoughts_tokens": 0,
+        "total_tokens": 12338
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies Susie as the first pet adopted and provides supporting context that aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 317,
+        "completion_tokens": 34,
+        "thoughts_tokens": 0,
+        "total_tokens": 351
+      },
+      "judge_duration_ms": 991.35
+    },
+    {
+      "qa_index": 55,
+      "question": "Which pet did Jolene adopt more recently - Susie or Seraphim?",
+      "answer": "Jolene adopted **Seraphim** more recently. Jolene acquired Seraphim in **January 2022** (purchased in Paris), while she adopted her other snake, **Susie**, two years prior to August/September 2023, placing Susie's adoption around **August/September 2021**.",
+      "golden_answer": "Seraphim",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:24",
+        "D2:28",
+        "D16:6"
+      ],
+      "response_duration_ms": 3883.11,
+      "search_duration_ms": 1939.9,
+      "token_usage": {
+        "prompt_tokens": 12094,
+        "completion_tokens": 752,
+        "thoughts_tokens": 0,
+        "total_tokens": 12846
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies Seraphim as the more recently adopted pet and provides supporting details that align with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 324,
+        "completion_tokens": 37,
+        "thoughts_tokens": 0,
+        "total_tokens": 361
+      },
+      "judge_duration_ms": 1025.21
+    },
+    {
+      "qa_index": 56,
+      "question": "When did Deborah lead a meditation session during the sunset?",
+      "answer": "Deborah led a meditation yoga session for elderly people at a local care home during sunset between August 7 and August 13, 2023.",
+      "golden_answer": "week before 16 August, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D18:8"
+      ],
+      "response_duration_ms": 5380.39,
+      "search_duration_ms": 1584.76,
+      "token_usage": {
+        "prompt_tokens": 12622,
+        "completion_tokens": 563,
+        "thoughts_tokens": 0,
+        "total_tokens": 13185
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The date range provided in the generated answer (August 7-13, 2023) corresponds to the week before August 16, 2023.",
+      "judge_token_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 50,
+        "thoughts_tokens": 0,
+        "total_tokens": 339
+      },
+      "judge_duration_ms": 787.5
+    },
+    {
+      "qa_index": 57,
+      "question": "When did Jolene gift her partner a new console?",
+      "answer": "Jolene gifted her partner a new black Xbox console on August 17, 2023.",
+      "golden_answer": "17 August, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D19:2"
+      ],
+      "response_duration_ms": 4298.57,
+      "search_duration_ms": 1853.1,
+      "token_usage": {
+        "prompt_tokens": 12204,
+        "completion_tokens": 659,
+        "thoughts_tokens": 0,
+        "total_tokens": 12863
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the date mentioned in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 277,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 302
+      },
+      "judge_duration_ms": 716.16
+    },
+    {
+      "qa_index": 60,
+      "question": "When did Deborah go to a yoga retreat near her mom's place?",
+      "answer": "Deborah attended a yoga retreat near her mother's place from August 17 to August 23, 2023.",
+      "golden_answer": "a week before 24 August,2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D21:1"
+      ],
+      "response_duration_ms": 5591.51,
+      "search_duration_ms": 1794.64,
+      "token_usage": {
+        "prompt_tokens": 13543,
+        "completion_tokens": 537,
+        "thoughts_tokens": 0,
+        "total_tokens": 14080
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies the timeframe as the week leading up to August 24, 2023.",
+      "judge_token_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 36,
+        "thoughts_tokens": 0,
+        "total_tokens": 325
+      },
+      "judge_duration_ms": 680.13
+    },
+    {
+      "qa_index": 65,
+      "question": "Which country was Jolene located in during the last week of August 2023?",
+      "answer": "The provided memories do not contain information specifying the country Jolene was in during the last week of August 2023 (August 27–September 2, 2023). While Jolene traveled to a meditation retreat in Phuket starting the weekend of September 2-3, 2023, there is no evidence in the records indicating she was outside of her home country prior to that trip.",
+      "golden_answer": "Brazil",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:1"
+      ],
+      "response_duration_ms": 4086.04,
+      "search_duration_ms": 1848.11,
+      "token_usage": {
+        "prompt_tokens": 11872,
+        "completion_tokens": 867,
+        "thoughts_tokens": 0,
+        "total_tokens": 12739
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer explicitly states it lacks the information to answer the question, whereas the gold answer provides a specific location.",
+      "judge_token_usage": {
+        "prompt_tokens": 341,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 376
+      },
+      "judge_duration_ms": 983.72
+    },
+    {
+      "qa_index": 66,
+      "question": "When did Jolene and her partner return home from Rio de Janeiro?",
+      "answer": "Jolene and her partner returned home from their trip to Rio de Janeiro on August 29, 2023.",
+      "golden_answer": "29 August, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:1"
+      ],
+      "response_duration_ms": 6394.04,
+      "search_duration_ms": 1677.7,
+      "token_usage": {
+        "prompt_tokens": 12097,
+        "completion_tokens": 566,
+        "thoughts_tokens": 0,
+        "total_tokens": 12663
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer provides the exact date specified in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 25,
+        "thoughts_tokens": 0,
+        "total_tokens": 309
+      },
+      "judge_duration_ms": 791.97
+    },
+    {
+      "qa_index": 68,
+      "question": "When did Deborah visit Brazil?",
+      "answer": "Deborah visited Rio de Janeiro, Brazil, three years prior to August 30, 2023, which places her visit in August 2020.",
+      "golden_answer": "2020",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D23:18"
+      ],
+      "response_duration_ms": 2534.48,
+      "search_duration_ms": 1496.07,
+      "token_usage": {
+        "prompt_tokens": 12062,
+        "completion_tokens": 558,
+        "thoughts_tokens": 0,
+        "total_tokens": 12620
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly calculates the year 2020 based on the provided timeframe.",
+      "judge_token_usage": {
+        "prompt_tokens": 280,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 310
+      },
+      "judge_duration_ms": 1017.54
+    },
+    {
+      "qa_index": 71,
+      "question": "When did Deborah go to a community meetup?",
+      "answer": "Deborah attended a community meetup on Friday, September 1, 2023.",
+      "golden_answer": "last week of August 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D24:1"
+      ],
+      "response_duration_ms": 2025.29,
+      "search_duration_ms": 1289.22,
+      "token_usage": {
+        "prompt_tokens": 11434,
+        "completion_tokens": 486,
+        "thoughts_tokens": 0,
+        "total_tokens": 11920
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer provides a date (September 1, 2023) that falls outside of the gold answer's specified timeframe (the last week of August 2023).",
+      "judge_token_usage": {
+        "prompt_tokens": 270,
+        "completion_tokens": 53,
+        "thoughts_tokens": 0,
+        "total_tokens": 323
+      },
+      "judge_duration_ms": 1549.32
+    },
+    {
+      "qa_index": 73,
+      "question": "Did Jolene teach herself how to play the console?",
+      "answer": "Yes, Jolene taught herself how to play video games. She began her interest in gaming during childhood, specifically when her parents gifted her a Nintendo game console at 10 years old. While she learned to play independently, she received strong support from her father, and her mother would play games with her.",
+      "golden_answer": "yes",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:28",
+        "D24:8"
+      ],
+      "response_duration_ms": 4231.59,
+      "search_duration_ms": 1472.27,
+      "token_usage": {
+        "prompt_tokens": 12434,
+        "completion_tokens": 657,
+        "thoughts_tokens": 0,
+        "total_tokens": 13091
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer confirms that Jolene taught herself to play, which aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 308,
+        "completion_tokens": 31,
+        "thoughts_tokens": 0,
+        "total_tokens": 339
+      },
+      "judge_duration_ms": 782.35
+    },
+    {
+      "qa_index": 76,
+      "question": "When did Jolene and her partner try scuba diving lessons?",
+      "answer": "Jolene tried a scuba diving lesson on September 15, 2023. The provided memories do not indicate that her partner participated in this lesson with her; she only mentioned discovering a dive spot that they could explore together in the future.",
+      "golden_answer": "Friday before 17 September, 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D29:4"
+      ],
+      "response_duration_ms": 4000.73,
+      "search_duration_ms": 2442.18,
+      "token_usage": {
+        "prompt_tokens": 12770,
+        "completion_tokens": 610,
+        "thoughts_tokens": 0,
+        "total_tokens": 13380
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "September 15, 2023, was indeed the Friday before September 17, 2023, and the answer correctly identifies the date while noting the ambiguity regarding the partner's participation.",
+      "judge_token_usage": {
+        "prompt_tokens": 309,
+        "completion_tokens": 57,
+        "thoughts_tokens": 0,
+        "total_tokens": 366
+      },
+      "judge_duration_ms": 898.03
+    },
+    {
+      "qa_index": 77,
+      "question": "Where did Jolene and her partner find a cool diving spot?",
+      "answer": "Jolene discovered the cool dive spot following a scuba diving lesson she took on September 15, 2023. However, she did not specify the name or the geographic location of this dive spot during her conversation with Deborah.",
+      "golden_answer": "Phuket",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D27:1",
+        "D29:4"
+      ],
+      "response_duration_ms": 3821.89,
+      "search_duration_ms": 2135.19,
+      "token_usage": {
+        "prompt_tokens": 13217,
+        "completion_tokens": 545,
+        "thoughts_tokens": 0,
+        "total_tokens": 13762
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer explicitly states that the location was not specified, which contradicts the gold answer identifying the location as Phuket.",
+      "judge_token_usage": {
+        "prompt_tokens": 296,
+        "completion_tokens": 35,
+        "thoughts_tokens": 0,
+        "total_tokens": 331
+      },
+      "judge_duration_ms": 673.38
+    },
+    {
+      "qa_index": 78,
+      "question": "Where did Jolene and her partner spend most of September 2023?",
+      "answer": "Jolene and her partner spent the majority of September 2023 at a meditation retreat in Phuket. They traveled to the retreat, which featured a building with a curved roof near a lake, over the weekend of September 2-3, 2023, and remained there for a few weeks to practice meditation and find balance alongside Jolene's engineering studies.",
+      "golden_answer": "Phuket",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D2:1"
+      ],
+      "response_duration_ms": 4550.94,
+      "search_duration_ms": 2022.44,
+      "token_usage": {
+        "prompt_tokens": 11367,
+        "completion_tokens": 748,
+        "thoughts_tokens": 0,
+        "total_tokens": 12115
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies Phuket as the location where they spent most of September 2023.",
+      "judge_token_usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 362
+      },
+      "judge_duration_ms": 888.57
+    },
+    {
+      "qa_index": 79,
+      "question": "Has Deborah tried surfing?",
+      "answer": "Yes, Deborah has tried surfing. She confirmed her experience with surfing to Jolene on September 17, 2023. Furthermore, on September 15, 2023, Deborah shared that she discovered her love for surfing at a special beach, which is also the location where she got married.",
+      "golden_answer": "yes",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D28:11",
+        "D29:25"
+      ],
+      "response_duration_ms": 3807.25,
+      "search_duration_ms": 1262.32,
+      "token_usage": {
+        "prompt_tokens": 12278,
+        "completion_tokens": 585,
+        "thoughts_tokens": 0,
+        "total_tokens": 12863
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer confirms that Deborah has tried surfing, which aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 306,
+        "completion_tokens": 29,
+        "thoughts_tokens": 0,
+        "total_tokens": 335
+      },
+      "judge_duration_ms": 849.84
+    },
+    {
+      "qa_index": 80,
+      "question": "Has Jolene tried surfing?",
+      "answer": "No, Jolene has not yet tried surfing. Although she has been interested in the activity since at least March 22, 2023, and has prepared by watching videos and obtaining a beginner's surfing guide, she confirmed to Deborah on September 17, 2023, that she had only just started learning about it and had not yet gone surfing. She and Deborah are currently planning to try surfing together in October 2023.",
+      "golden_answer": "no",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D10:20",
+        "D29:26",
+        "D29:30"
+      ],
+      "response_duration_ms": 2648.22,
+      "search_duration_ms": 1845.29,
+      "token_usage": {
+        "prompt_tokens": 12190,
+        "completion_tokens": 686,
+        "thoughts_tokens": 0,
+        "total_tokens": 12876
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly states that Jolene has not tried surfing, which aligns with the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 338,
+        "completion_tokens": 32,
+        "thoughts_tokens": 0,
+        "total_tokens": 370
+      },
+      "judge_duration_ms": 935.8
+    },
+    {
+      "qa_index": 81,
+      "question": "When did the Deboran and Jolene agree to go surfing?",
+      "answer": "Deborah and Jolene agreed to go surfing together on September 17, 2023. During this conversation, Jolene proposed planning the adventure for the following month (October 2023) and promised to check her schedule to finalize a suitable time with Deborah.",
+      "golden_answer": "in October 2023",
+      "category": 2,
+      "category_name": "Temporal",
+      "evidence": [
+        "D29:34"
+      ],
+      "response_duration_ms": 2533.3,
+      "search_duration_ms": 2306.42,
+      "token_usage": {
+        "prompt_tokens": 11746,
+        "completion_tokens": 581,
+        "thoughts_tokens": 0,
+        "total_tokens": 12327
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies that the agreement to go surfing was planned for October 2023, even though it provides additional context about the conversation date.",
+      "judge_token_usage": {
+        "prompt_tokens": 311,
+        "completion_tokens": 44,
+        "thoughts_tokens": 0,
+        "total_tokens": 355
+      },
+      "judge_duration_ms": 1050.07
+    },
+    {
+      "qa_index": 82,
+      "question": "Which locations does Deborah practice her yoga at?",
+      "answer": "Deborah practices yoga in several distinct locations:\n\n*   **Her old home:** Specifically in the living room, where she utilizes a window seat that holds sentimental value.\n*   **A park near her house:** This location features a forest trail and a beach, where she practices yoga and reflects. She also has a special bench in this park that holds significant memories of her mother.\n*   **The beach:** Beyond the beach in her local park, she also practiced yoga on the beach in **Bali** during a trip in 2022.\n*   **A dance studio:** Where she has practiced with her colleague **Anna**.\n*   **Her favorite studio:** A room equipped with a bench and a window.\n*   **Her neighborhood:** Where she hosts and participates in community yoga classes on Fridays.\n*   **General park settings:** She has been noted practicing yoga in parks with groups of people.",
+      "golden_answer": "at her mother's old home, park, yoga studio, beach",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:11",
+        "D2:13",
+        "D3:6",
+        "D4:12",
+        "D6:10"
+      ],
+      "response_duration_ms": 3293.27,
+      "search_duration_ms": 1642.8,
+      "token_usage": {
+        "prompt_tokens": 12478,
+        "completion_tokens": 924,
+        "thoughts_tokens": 0,
+        "total_tokens": 13402
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the locations mentioned in the gold answer (mother's old home, park, yoga studio, beach) while providing additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 43,
+        "thoughts_tokens": 0,
+        "total_tokens": 489
+      },
+      "judge_duration_ms": 626.25
+    },
+    {
+      "qa_index": 83,
+      "question": "What kind of professional activities does Jolene participate in to gain more experience in her field?",
+      "answer": "To gain experience in her field, Jolene participates in several professional activities: she completed an internship at a well-known engineering firm (as of June 6, 2023), where she applied her academic learning to real-world projects. Additionally, she actively networks, attends workshops, and presents at virtual conferences to advance her career (as of August 24, 2023). Furthermore, she has developed a plan for a volunteer program focused on green technology, through which she intends to teach STEM subjects to underprivileged children by partnering with local schools and community centers.",
+      "golden_answer": "present work at virtual conference, attend workshops  and intern at firms",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D21:6",
+        "D13:5"
+      ],
+      "response_duration_ms": 5911.68,
+      "search_duration_ms": 2706.81,
+      "token_usage": {
+        "prompt_tokens": 12168,
+        "completion_tokens": 720,
+        "thoughts_tokens": 0,
+        "total_tokens": 12888
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the professional activities mentioned in the gold answer, even though it adds extra context.",
+      "judge_token_usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 33,
+        "thoughts_tokens": 0,
+        "total_tokens": 417
+      },
+      "judge_duration_ms": 729.09
+    },
+    {
+      "qa_index": 84,
+      "question": "What kind of engineering projects has Jolene worked on?",
+      "answer": "Jolene has worked on a diverse range of engineering projects throughout 2023, often focusing on sustainability and social impact:\n\n*   **Electrical Engineering Project:** Completed during the week of January 16–22, 2023.\n*   **Sustainable Water Purifier:** Designed for a rural community in need; Jolene reached a major milestone with this project on January 28, 2023.\n*   **Robotics Project:** A large project assigned by her engineering professor, which Jolene was working on as of February 1, 2023.\n*   **Solar Powered Vehicle:** A demanding project featuring a solar panel on its back, which Jolene completed in May 2023.\n*   **Aerial Surveillance Prototype:** A project Jolene was working on as of August 12, 2023, intended to be a more productive and affordable system for emergency response and environmental monitoring.\n\nAdditionally, Jolene has been interning at a well-known engineering firm (as of June 6, 2023), where she applies her academic knowledge to real-world projects.",
+      "golden_answer": "electrical engineering, robotics, sustainable water purifier, productive and affordable aerial surveillance system",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D1:2",
+        "D3:1",
+        "D4:5",
+        "D17:10",
+        "D17:12"
+      ],
+      "response_duration_ms": 3755.72,
+      "search_duration_ms": 2467.3,
+      "token_usage": {
+        "prompt_tokens": 11331,
+        "completion_tokens": 915,
+        "thoughts_tokens": 0,
+        "total_tokens": 12246
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes all the projects mentioned in the gold answer, along with additional context.",
+      "judge_token_usage": {
+        "prompt_tokens": 502,
+        "completion_tokens": 30,
+        "thoughts_tokens": 0,
+        "total_tokens": 532
+      },
+      "judge_duration_ms": 828.25
+    },
+    {
+      "qa_index": 85,
+      "question": "Which community activities have Deborah and Anna participated in?",
+      "answer": "Deborah and her neighbor, Anna, have participated in several community and shared activities:\n\n*   **Yoga:** They first met at a yoga session in the park on January 31, 2023. They subsequently bonded during a yoga class on February 3, 2023, where they practiced dance poses and the Warrior II pose.\n*   **Running:** On July 9, 2023, Deborah shared that she had started a running group with Anna to connect with others who care about fitness.\n*   **Community Service:** On September 16, 2023, Deborah and Anna conducted a free gardening class for their community, which was attended by people of all ages.\n*   **Personal Connection:** Beyond organized activities, they have shared personal moments, such as on August 11, 2023, when Deborah shared her life story with Anna, and in early March 2023, when Anna brought Deborah a homemade vegan stir-fry.",
+      "golden_answer": "yoga, running",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D4:12",
+        "D4:16",
+        "D15:1"
+      ],
+      "response_duration_ms": 2904.03,
+      "search_duration_ms": 1734.06,
+      "token_usage": {
+        "prompt_tokens": 11417,
+        "completion_tokens": 936,
+        "thoughts_tokens": 0,
+        "total_tokens": 12353
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer correctly identifies yoga and running as community activities, even though it includes additional information not present in the gold answer.",
+      "judge_token_usage": {
+        "prompt_tokens": 458,
+        "completion_tokens": 37,
+        "thoughts_tokens": 0,
+        "total_tokens": 495
+      },
+      "judge_duration_ms": 725.93
+    },
+    {
+      "qa_index": 86,
+      "question": "What gifts has Deborah received?",
+      "answer": "Deborah has received the following gifts and inheritances:\n\n1. **A handwritten note:** Received on January 26, 2023, from her yoga group members, thanking her for her positive influence.\n2. **A bouquet of flowers:** Given to her by a friend during a difficult period to provide hope, courage, and warmth.\n3. **A gold chain necklace (amulet):** An heirloom from her mother that Deborah uses for comfort and to feel close to her mother's love.\n4. **A cat named Max:** Inherited from her mother after her mother passed away; Max is currently 8 years old.",
+      "golden_answer": "an appreciate letter from her community, a flower bouqet from her friend, a motivational quote from a friend",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D2:7",
+        "D2:9",
+        "D4:26",
+        "D23:20",
+        "D23:22"
+      ],
+      "response_duration_ms": 3158.45,
+      "search_duration_ms": 1663.29,
+      "token_usage": {
+        "prompt_tokens": 13299,
+        "completion_tokens": 846,
+        "thoughts_tokens": 0,
+        "total_tokens": 14145
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "CORRECT",
+      "is_correct": true,
+      "judge_reasoning": "The generated answer includes the items mentioned in the gold answer (letter, flowers, and quote/note) while adding extra context and items, which is acceptable under the provided instructions.",
+      "judge_token_usage": {
+        "prompt_tokens": 396,
+        "completion_tokens": 48,
+        "thoughts_tokens": 0,
+        "total_tokens": 444
+      },
+      "judge_duration_ms": 953.54
+    },
+    {
+      "qa_index": 87,
+      "question": "Which countries has Deborah traveled to?",
+      "answer": "Based on the episodic memories provided, Deborah has traveled to the following countries:\n\n*   **Indonesia:** Deborah visited Bali in 2022, describing it as a gorgeous island that brought her peace and was ideal for practicing yoga on the beach.\n*   **Brazil:** Deborah visited Rio de Janeiro in 2020 (three years prior to her August 2023 conversation), where she explored historical temples.",
+      "golden_answer": "Thailand, Brazil",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D6:10",
+        "D23:18"
+      ],
+      "response_duration_ms": 2197.82,
+      "search_duration_ms": 1872.15,
+      "token_usage": {
+        "prompt_tokens": 12266,
+        "completion_tokens": 616,
+        "thoughts_tokens": 0,
+        "total_tokens": 12882
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer includes an incorrect location (Indonesia) and misses one of the countries listed in the gold answer (Thailand).",
+      "judge_token_usage": {
+        "prompt_tokens": 332,
+        "completion_tokens": 37,
+        "thoughts_tokens": 0,
+        "total_tokens": 369
+      },
+      "judge_duration_ms": 854.94
+    },
+    {
+      "qa_index": 88,
+      "question": "What activities does Deborah pursue besides practicing and teaching yoga?",
+      "answer": "Besides practicing and teaching yoga, Deborah pursues several other activities focused on mindfulness, self-care, and community:\n\n*   **Physical Exercise:** Deborah incorporates **morning jogging** into her daily routine (which she began on **February 24, 2023**) and enjoys **running** with others.\n*   **Nature and Outdoors:** She frequently spends time **walking** and **exploring nature** in a **park near her house**, which features a **forest trail** and a **beach**. She finds these outdoor settings ideal for reflection and often takes **photos of sunsets** and nature during her walks.\n*   **Meditation and Mindfulness:** She practices **meditation** regularly and organizes **mindfulness and self-care workshops** to foster community and personal growth. To enhance these practices, she uses **candles and essential oils** to create a calming atmosphere.\n*   **Social and Personal Interests:** Deborah enjoys spending quality time with her **husband**, noting that they share interests in outdoor exploration and previously enjoyed playing **video games** together. She also values the community connections she builds through her teaching and events, which she considers one of life's best parts.",
+      "golden_answer": "biking, going to art shows, running, organizing workshops to practice mindfulness and self-care, surfing, gardening",
+      "category": 1,
+      "category_name": "Multi-Hop",
+      "evidence": [
+        "D12:1",
+        "D15:1",
+        "D15:11",
+        "D28:11",
+        "D29:1"
+      ],
+      "response_duration_ms": 3389.75,
+      "search_duration_ms": 1669.26,
+      "token_usage": {
+        "prompt_tokens": 12761,
+        "completion_tokens": 957,
+        "thoughts_tokens": 0,
+        "total_tokens": 13718
+      },
+      "model": "gemini-3.1-flash-lite",
+      "judge_model": "gemini-3.1-flash-lite",
+      "judge_label": "WRONG",
+      "is_correct": false,
+      "judge_reasoning": "The generated answer fails to mention several key activities listed in the gold answer, such as biking, going to art shows, surfing, and gardening.",
+      "judge_token_usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 41,
+        "thoughts_tokens": 0,
+        "total_tokens": 550
+      },
+      "judge_duration_ms": 1125.34
+    }
+  ]
+}

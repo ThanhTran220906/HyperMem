@@ -1,0 +1,134 @@
+{
+  "stage1_episode_extraction": {
+    "7": {
+      "num_messages": 681,
+      "num_episodes": 82,
+      "wall_time_s": 1271.52,
+      "tokens": {
+        "prompt_tokens": 850169,
+        "completion_tokens": 78416,
+        "total_tokens": 928585,
+        "call_count": 740,
+        "total_duration": 1271.2979434027802
+      }
+    },
+    "6": {
+      "num_messages": 689,
+      "num_episodes": 87,
+      "wall_time_s": 1333.81,
+      "tokens": {
+        "prompt_tokens": 852885,
+        "completion_tokens": 78839,
+        "total_tokens": 931724,
+        "call_count": 752,
+        "total_duration": 1333.4512905958109
+      }
+    }
+  },
+  "stage2_hypergraph_extraction": {
+    "6": {
+      "stats": {
+        "facts": 657,
+        "fact_hyperedges": 86,
+        "episodes": 87,
+        "episode_hyperedges": 34,
+        "topics": 34
+      },
+      "bidirectional_link_errors": 0,
+      "topic_wall_time_s": 4335.36,
+      "fact_wall_time_s": 1932.62,
+      "total_wall_time_s": 6268.48,
+      "topic_tokens": {
+        "prompt_tokens": 2030015,
+        "completion_tokens": 338943,
+        "total_tokens": 2368958,
+        "call_count": 476,
+        "total_duration": 4333.826199500123
+      },
+      "fact_tokens": {
+        "prompt_tokens": 297642,
+        "completion_tokens": 155911,
+        "total_tokens": 453553,
+        "call_count": 69,
+        "total_duration": 1931.5558667003643
+      }
+    },
+    "7": {
+      "stats": {
+        "facts": 615,
+        "fact_hyperedges": 82,
+        "episodes": 82,
+        "episode_hyperedges": 28,
+        "topics": 28
+      },
+      "bidirectional_link_errors": 0,
+      "topic_wall_time_s": 6014.88,
+      "fact_wall_time_s": 2517.68,
+      "total_wall_time_s": 8533.52,
+      "topic_tokens": {
+        "prompt_tokens": 2631696,
+        "completion_tokens": 472244,
+        "total_tokens": 3103940,
+        "call_count": 453,
+        "total_duration": 6013.35372830159
+      },
+      "fact_tokens": {
+        "prompt_tokens": 315605,
+        "completion_tokens": 159517,
+        "total_tokens": 475122,
+        "call_count": 59,
+        "total_duration": 2516.13770179986
+      }
+    }
+  },
+  "stage3_index_building": {
+    "6": {
+      "bm25_status": "skipped",
+      "bm25_wall_time_s": 0.0,
+      "emb_status": "completed",
+      "emb_wall_time_s": 986.63,
+      "propagation_metadata": {
+        "alpha": 0.5,
+        "aggregate_type": "sum",
+        "num_nodes": 778,
+        "num_hyperedges": 120,
+        "num_updated_nodes": 744
+      }
+    },
+    "7": {
+      "bm25_status": "completed",
+      "bm25_wall_time_s": 7.55,
+      "emb_status": "completed",
+      "emb_wall_time_s": 860.37,
+      "propagation_metadata": {
+        "alpha": 0.5,
+        "aggregate_type": "sum",
+        "num_nodes": 725,
+        "num_hyperedges": 110,
+        "num_updated_nodes": 697
+      }
+    }
+  },
+  "stage4_retrieval": {
+    "6": {
+      "num_queries": 150,
+      "wall_time_s": 229.78,
+      "avg_retrieval_ms": 1530.17,
+      "p95_retrieval_ms": 1863.04,
+      "avg_selected_topics": 15.0,
+      "avg_selected_episodes": 25.0,
+      "avg_selected_facts": 30.0,
+      "avg_context_words": 7769.6
+    },
+    "7": {
+      "num_queries": 191,
+      "wall_time_s": 326.22,
+      "avg_retrieval_ms": 1705.64,
+      "p95_retrieval_ms": 2434.0,
+      "avg_selected_topics": 15.0,
+      "avg_selected_episodes": 25.0,
+      "avg_selected_facts": 30.0,
+      "avg_context_words": 7828.9
+    }
+  }
+}
